@@ -1,0 +1,17 @@
+{
+  "headline": "Recorded crime in Bangladesh has climbed back above its 2019 level",
+  "standfirst": "Bangladesh Police recorded {kpi.cases} from {data.first} to {data.last}. Monthly cases fell to {trend.low} in {trend.low_period} and have risen since, reaching {trend.last} in {trend.last_period}.",
+  "sections": [
+    {"chart": "trend", "heading": "A collapse in August 2024, then a long climb",
+     "text": "The busiest month was {trend.peak_period}, with {trend.peak}. The quietest was {trend.low_period}, the month of the change of government, with {trend.low}.\n\nSince then the count has kept rising. {trend.last_period} recorded {trend.last}, {trend.yoy_pct} on the same month a year earlier."},
+    {"chart": "units", "heading": "A few police units carry most of the load",
+     "text": "{units.top} recorded the most cases: {units.top_value}, or {units.top_share} of the national total. The three largest units together account for {units.top3_share}. The smallest, {units.bottom}, recorded {units.bottom_value}."},
+    {"chart": "mix", "heading": "The mix of crimes has barely moved",
+     "text": "{mix.largest_part} is the largest group: {mix.largest_share} of all cases over the whole period, and {mix.latest_largest_share} in {mix.latest_period}."},
+    {"chart": "grid", "heading": "Where each kind of case is recorded",
+     "text": "The largest single cell is {grid.max_x} in {grid.max_y}, with {grid.max_value} cases. Some combinations are almost empty: {grid.min_x} in {grid.min_y} recorded {grid.min_value}."},
+    {"chart": "season", "heading": "A mild seasonal rhythm",
+     "text": "On average {season.peak_month} is the busiest month ({season.peak_month_value}) and {season.low_month} the quietest ({season.low_month_value})."}
+  ],
+  "closing": "These are recorded cases, not all crimes committed: the count rises and falls with how many people can reach the police, as August 2024 shows."
+}

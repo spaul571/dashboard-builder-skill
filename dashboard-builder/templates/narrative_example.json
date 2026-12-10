@@ -1,0 +1,15 @@
+{
+  "headline": "Lending grew, and bad loans sit in a few branches",
+  "standfirst": "The bank disbursed {kpi.total_disbursed} from {data.first} to {data.last}. {npl.top} has the highest share of non-performing loans, {npl.top_value}.",
+  "sections": [
+    {"chart": "trend", "heading": "Disbursement over time",
+     "text": "Monthly disbursement peaked at {trend.peak} in {trend.peak_period}. In {trend.last_period} it was {trend.last}, {trend.yoy_pct} on a year earlier."},
+    {"chart": "npl", "heading": "Where loans go bad",
+     "text": "{npl.top} has the highest NPL share ({npl.top_value}), followed by {npl.second} ({npl.second_value}). {npl.bottom} has the lowest ({npl.bottom_value})."},
+    {"chart": "borrowers", "heading": "The largest borrowers",
+     "text": "{borrowers.top} borrowed the most, {borrowers.top_value}. The three largest borrowers together took {borrowers.top3_share} of all disbursement."},
+    {"chart": "products", "heading": "What the money is lent for",
+     "text": "{products.largest_part} is the largest product, {products.largest_share} of all disbursement."}
+  ],
+  "closing": "NPL share here is the share of the outstanding balance on loans marked NPL."
+}

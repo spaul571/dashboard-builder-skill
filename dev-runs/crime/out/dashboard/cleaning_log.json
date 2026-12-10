@@ -1,0 +1,51 @@
+{
+  "input": "F:\\Projects\\DataVisualizationSkill\\datasets\\bangladesh-crime\\Bangladesh_Crime_Statistics_Jan2019-Sep2026.xlsx",
+  "input_sha256": "fa691348ea4fe5117ac449e82c15a05ec16b6d50ba8b2ace302a8fe08b678247",
+  "sheet": "Merged Data",
+  "output": "F:\\Projects\\DataVisualizationSkill\\dev-runs\\crime\\work\\clean.parquet",
+  "rows_in": 1581,
+  "columns_in": 22,
+  "rows_out": 23715,
+  "columns_out": 5,
+  "steps": [
+    {
+      "step": "plan: drop_columns",
+      "detail": "columns=['Recovery Total', 'Total Cases', 'Year', 'Month']",
+      "rows_before": 1581,
+      "rows_after": 1581,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: melt",
+      "detail": "id_columns=['Month Tag', 'Police Unit', 'Unit Type'], name=Crime type, value=Cases (15 columns into 'Crime type' and 'Cases')",
+      "rows_before": 1581,
+      "rows_after": 23715,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: map_values",
+      "detail": "column=Crime type, map={'Recovery Cases - Arms Act': 'Arms Act (recovery)', 'Recov… (6,324 cells changed)",
+      "rows_before": 23715,
+      "rows_after": 23715,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: rename",
+      "detail": "columns={'Month Tag': 'Month'}",
+      "rows_before": 23715,
+      "rows_after": 23715,
+      "cells_changed": 0
+    }
+  ],
+  "missing_after": {},
+  "possible_outliers_kept": {
+    "Cases": 3731
+  },
+  "column_kinds": {
+    "Month": "date",
+    "Police Unit": "category",
+    "Unit Type": "category",
+    "Crime type": "category",
+    "Cases": "number"
+  }
+}

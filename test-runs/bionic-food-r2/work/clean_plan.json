@@ -1,0 +1,3 @@
+[
+  {"op": "drop_rows", "column": "priceflag", "contains": "aggregate"}
+]

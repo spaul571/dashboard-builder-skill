@@ -1,0 +1,115 @@
+[
+ {
+  "op": "keep_rows",
+  "column": "pricetype",
+  "in": [
+   "Retail"
+  ]
+ },
+ {
+  "op": "drop_columns",
+  "columns": [
+   "currency"
+  ]
+ },
+ {
+  "op": "rename",
+  "columns": {
+   "admin1": "division",
+   "admin2": "district"
+  }
+ },
+ {
+  "op": "map_values",
+  "column": "district",
+  "map": {
+   "Cox'S Bazar": "Cox's Bazar"
+  }
+ },
+ {
+  "op": "map_values",
+  "column": "market",
+  "map": {
+   "Cox`s Bazar Sadar": "Cox's Bazar Sadar"
+  }
+ },
+ {
+  "op": "map_values",
+  "column": "commodity",
+  "map": {
+   "Apples (royal gala)": "Apples (royal gala), per kg",
+   "Bananas (green)": "Bananas (green), per piece",
+   "Bananas (ripe)": "Bananas (ripe), per piece",
+   "Bathing soap": "Bathing soap, per piece",
+   "Beans (mung, large grain)": "Beans (mung, large grain), per kg",
+   "Cabbage": "Cabbage, per kg",
+   "Carrots": "Carrots, per kg",
+   "Cauliflower": "Cauliflower, per kg",
+   "Chickpeas": "Chickpeas, per kg",
+   "Chili (green)": "Chili (green), per kg",
+   "Chili (whole, dry, Indian Teja)": "Chili (whole, dry, Indian Teja), per kg",
+   "Cucumber (short, khira)": "Cucumber (short, khira), per kg",
+   "Dishwashing liquid": "Dishwashing liquid, per piece",
+   "Eggplants": "Eggplants, per kg",
+   "Eggs (brown)": "Eggs (brown), per piece",
+   "Eggs (white)": "Eggs (white), per piece",
+   "Firewood": "Firewood, per kg",
+   "Fish (dry, belt 10-12)": "Fish (dry, belt 10-12), per kg",
+   "Fish (live, pangasius)": "Fish (live, pangasius), per kg",
+   "Fish (live, tilapia)": "Fish (live, tilapia), per kg",
+   "Fish (tilapia, fresh)": "Fish (tilapia, fresh), per kg",
+   "Fuel (diesel)": "Fuel (diesel), per litre",
+   "Fuel (gas)": "Fuel (gas), per 12 kg",
+   "Fuel (kerosene)": "Fuel (kerosene), per litre",
+   "Fuel (petrol)": "Fuel (petrol), per litre",
+   "Garlic (imported, China)": "Garlic (imported, China), per kg",
+   "Ginger (imported)": "Ginger (imported), per kg",
+   "Ginger (local)": "Ginger (local), per kg",
+   "Gourd (bitter)": "Gourd (bitter), per kg",
+   "Gourd (bottle)": "Gourd (bottle), per kg",
+   "Handwash soap": "Handwash soap, per piece",
+   "Hyacinth (sim)": "Hyacinth (sim), per kg",
+   "Laundry detergent": "Laundry detergent, per piece",
+   "Lemon (medium size)": "Lemon (medium size), per piece",
+   "Lentils (masur)": "Lentils (masur), per kg",
+   "Meat (beef)": "Meat (beef), per kg",
+   "Meat (chicken, broiler)": "Meat (chicken, broiler), per kg",
+   "Meat (chicken, sonali)": "Meat (chicken, sonali), per kg",
+   "Milk": "Milk, per litre",
+   "Milk (cow, pasteurized)": "Milk (cow, pasteurized), per litre",
+   "Milk (powder)": "Milk (powder), per 500 g",
+   "Oil (mustard)": "Oil (mustard), per litre",
+   "Oil (palm)": "Oil (palm), per litre",
+   "Oil (soybean, fortified)": "Oil (soybean, fortified), per litre",
+   "Onions (imported, China)": "Onions (imported, China), per kg",
+   "Onions (imported, India)": "Onions (imported, India), per kg",
+   "Oranges (malta)": "Oranges (malta), per kg",
+   "Papaya (green)": "Papaya (green), per kg",
+   "Potatoes (Holland, white)": "Potatoes (Holland, white), per kg",
+   "Pumpkin": "Pumpkin, per kg",
+   "Rice (BRRI-28)": "Rice (BRRI-28), per kg",
+   "Rice (BRRI-29)": "Rice (BRRI-29), per kg",
+   "Rice (BRRI-49)": "Rice (BRRI-49), per kg",
+   "Rice (Gazi)": "Rice (Gazi), per kg",
+   "Rice (Kajla)": "Rice (Kajla), per kg",
+   "Rice (Nurjahan)": "Rice (Nurjahan), per kg",
+   "Rice (Pyzam)": "Rice (Pyzam), per kg",
+   "Rice (coarse)": "Rice (coarse), per kg",
+   "Rice (coarse, BR-8/ 11/, Guti Sharna)": "Rice (coarse, BR-8/ 11/, Guti Sharna), per kg",
+   "Rice (coarse, Guti Sharna)": "Rice (coarse, Guti Sharna), per kg",
+   "Rice (medium grain)": "Rice (medium grain), per kg",
+   "Salt (iodized, Molla)": "Salt (iodized, Molla), per kg",
+   "Sanitary pads": "Sanitary pads, per 10 pieces",
+   "Snake gourd": "Snake gourd, per kg",
+   "Spinach (malabar)": "Spinach (malabar), per kg",
+   "Spinach (red)": "Spinach (red), per kg",
+   "Sugar": "Sugar, per kg",
+   "Toilet paper": "Toilet paper, per roll",
+   "Tomatoes (red)": "Tomatoes (red), per kg",
+   "Toothpaste": "Toothpaste, per piece",
+   "Turmeric (powder, Fresh)": "Turmeric (powder, Fresh), per kg",
+   "Wheat": "Wheat, per kg",
+   "Wheat flour": "Wheat flour, per kg"
+  }
+ }
+]

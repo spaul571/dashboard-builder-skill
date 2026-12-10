@@ -1,0 +1,89 @@
+{
+  "data": {
+    "rows": "1,577,122",
+    "columns": "4",
+    "first": "Oct 2012",
+    "last": "Sep 2017",
+    "source": "temperature.csv",
+    "rows_original": "45,253"
+  },
+  "kpi": {
+    "avg": "15.5 °C",
+    "high": "48.1 °C",
+    "low": "−30.8 °C",
+    "cities": "36"
+  },
+  "calendar": {
+    "title": "Average temperature by month and year",
+    "type": "calendar",
+    "caption": "On average Jul is highest (25.0 °C) and Jan lowest (5.21 °C). Highest single month: Jul 2016 (25.8 °C).",
+    "note": "",
+    "facts": {
+      "peak_month": "Jul",
+      "peak_month_value": "25.0 °C",
+      "low_month": "Jan",
+      "low_month_value": "5.21 °C",
+      "peak_cell": "Jul 2016",
+      "peak_cell_value": "25.8 °C"
+    }
+  },
+  "warmest": {
+    "title": "Warmest cities on average",
+    "type": "top_n",
+    "caption": "Highest: Miami (25.0 °C). Lowest: Montreal (7.20 °C).",
+    "note": "Showing the top 10 of 36.",
+    "facts": {
+      "top": "Miami",
+      "top_value": "25.0 °C",
+      "bottom": "Montreal",
+      "bottom_value": "7.20 °C",
+      "groups": "10",
+      "second": "Eilat",
+      "second_value": "23.3 °C",
+      "top_vs_bottom": "3.5"
+    }
+  },
+  "coldest": {
+    "title": "Coldest cities on average",
+    "type": "bar",
+    "caption": "Highest: Seattle (11.3 °C). Lowest: Montreal (7.20 °C).",
+    "note": "Showing 10 of 36.",
+    "facts": {
+      "top": "Seattle",
+      "top_value": "11.3 °C",
+      "bottom": "Montreal",
+      "bottom_value": "7.20 °C",
+      "groups": "10",
+      "second": "Pittsburgh",
+      "second_value": "10.9 °C",
+      "top_vs_bottom": "1.6"
+    }
+  },
+  "seasons": {
+    "title": "Spread of hourly temperatures by season",
+    "type": "box",
+    "caption": "Highest median: Summer (24.2 °C). Lowest: Winter (6.77 °C).",
+    "note": "",
+    "facts": {
+      "highest_group": "Summer",
+      "highest_median": "24.2 °C",
+      "lowest_group": "Winter",
+      "lowest_median": "6.77 °C",
+      "groups": "4"
+    }
+  },
+  "distribution": {
+    "title": "How often each temperature occurs",
+    "type": "histogram",
+    "caption": "Median 16.5 °C; the middle half lies between 8.76 °C and 23.2 °C. 12,813 unusually high or low values.",
+    "note": "",
+    "facts": {
+      "n": "1,577,122",
+      "mean": "15.5 °C",
+      "median": "16.5 °C",
+      "q1": "8.76 °C",
+      "q3": "23.2 °C",
+      "outliers": "12,813"
+    }
+  }
+}

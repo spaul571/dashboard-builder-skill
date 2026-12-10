@@ -1,0 +1,39 @@
+{
+  "input": "F:\\Projects\\skill-test-runs\\bionic-crime-r2\\Bangladesh_Crime_Statistics_Jan2019-Sep2026.xlsx",
+  "input_sha256": "fa691348ea4fe5117ac449e82c15a05ec16b6d50ba8b2ace302a8fe08b678247",
+  "sheet": "Merged Data",
+  "output": "F:\\Projects\\skill-test-runs\\bionic-crime-r2\\work\\clean.parquet",
+  "rows_in": 1581,
+  "columns_in": 22,
+  "rows_out": 23715,
+  "columns_out": 7,
+  "steps": [
+    {
+      "step": "plan: drop_columns",
+      "detail": "columns=['Recovery Total', 'Total Cases']",
+      "rows_before": 1581,
+      "rows_after": 1581,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: melt",
+      "detail": "id_columns=['Month Tag', 'Year', 'Month', 'Police Unit', 'Unit Type'], name=Crime Category, value=Count (15 columns into 'Crime Category' and 'Count')",
+      "rows_before": 1581,
+      "rows_after": 23715,
+      "cells_changed": 0
+    }
+  ],
+  "missing_after": {},
+  "possible_outliers_kept": {
+    "Count": 3731
+  },
+  "column_kinds": {
+    "Month Tag": "date",
+    "Year": "number",
+    "Month": "category",
+    "Police Unit": "category",
+    "Unit Type": "category",
+    "Crime Category": "category",
+    "Count": "number"
+  }
+}

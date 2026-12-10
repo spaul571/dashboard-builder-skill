@@ -1,0 +1,93 @@
+{
+  "input": "F:\\Projects\\skill-test-runs\\claude-temp-r2\\temperature.csv",
+  "input_sha256": "c6d66499febd6395834a12e25b50b38081e4399c3e999bfd8bf41c477e2a38d0",
+  "encoding": "utf-8-sig",
+  "separator": ",",
+  "output": "F:\\Projects\\skill-test-runs\\claude-temp-r2\\work\\clean.parquet",
+  "rows_in": 45253,
+  "columns_in": 37,
+  "rows_out": 1577122,
+  "columns_out": 4,
+  "steps": [
+    {
+      "step": "dates stored as text",
+      "detail": "'datetime' converted",
+      "rows_before": 45253,
+      "rows_after": 45253,
+      "cells_changed": 45253
+    },
+    {
+      "step": "plan: rename",
+      "detail": "columns={'datetime': 'time_utc'}",
+      "rows_before": 45253,
+      "rows_after": 45253,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: keep_rows",
+      "detail": "column=time_utc, max=2017-09-30 23:59:59",
+      "rows_before": 45253,
+      "rows_after": 43812,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: melt",
+      "detail": "id_columns=['time_utc'], name=city, value=temperature_k (36 columns into 'city' and 'temperature_k')",
+      "rows_before": 43812,
+      "rows_after": 1577232,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: missing",
+      "detail": "column=temperature_k, strategy=drop (110 empty cells in 'temperature_k' handled with 'drop')",
+      "rows_before": 1577232,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: derive",
+      "detail": "column=kelvin_offset, ratio=['temperature_k', 'temperature_k'], scale=273.15 (new column 'kelvin_offset')",
+      "rows_before": 1577122,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: derive",
+      "detail": "column=temperature_c, difference=['temperature_k', 'kelvin_offset'] (new column 'temperature_c')",
+      "rows_before": 1577122,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: derive",
+      "detail": "column=season, from=time_utc, part=month_name (new column 'season')",
+      "rows_before": 1577122,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: map_values",
+      "detail": "column=season, map={'Dec': 'Winter', 'Jan': 'Winter', 'Feb': 'Winter', 'Mar': … (1,577,122 cells changed)",
+      "rows_before": 1577122,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: drop_columns",
+      "detail": "columns=['temperature_k', 'kelvin_offset']",
+      "rows_before": 1577122,
+      "rows_after": 1577122,
+      "cells_changed": 0
+    }
+  ],
+  "missing_after": {},
+  "possible_outliers_kept": {
+    "temperature_c": 12813
+  },
+  "column_kinds": {
+    "time_utc": "date",
+    "city": "category",
+    "temperature_c": "number",
+    "season": "category"
+  }
+}

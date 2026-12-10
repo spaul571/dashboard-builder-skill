@@ -1,0 +1,83 @@
+{
+  "data": {
+    "rows": "7,561",
+    "columns": "16",
+    "scope": "Region: Chittagong",
+    "first": "Oct 2005",
+    "last": "Sep 2026",
+    "source": "wfp_food_prices_bgd.csv",
+    "rows_original": "34,490",
+    "rows_removed": "9,208"
+  },
+  "kpi": {
+    "average_price": "126 BDT",
+    "distinct_items": "69",
+    "market_count": "7,561"
+  },
+  "price_trend": {
+    "title": "Price Trend over Time",
+    "type": "line",
+    "caption": "Latest 183 BDT (Sep 2026), +37.1% on a year earlier. Peak 183 BDT in Sep 2026.",
+    "note": "50 months without data are shown as gaps.",
+    "facts": {
+      "first": "34.7 BDT",
+      "first_period": "Oct 2005",
+      "last": "183 BDT",
+      "last_period": "Sep 2026",
+      "change_pct": "+428%",
+      "peak": "183 BDT",
+      "peak_period": "Sep 2026",
+      "low": "28.5 BDT",
+      "low_period": "May 2006",
+      "mean": "62.8 BDT",
+      "periods": "202",
+      "yoy_pct": "+37.1%",
+      "year_ago": "134 BDT"
+    }
+  },
+  "commodity_comparison": {
+    "title": "Average Price by Commodity",
+    "type": "bar",
+    "caption": "Highest: Fuel (gas) (1,544 BDT). Lowest: Lemon (medium size) (8.33 BDT).",
+    "note": "Showing the top 15 of 69.",
+    "facts": {
+      "top": "Fuel (gas)",
+      "top_value": "1,544 BDT",
+      "bottom": "Lemon (medium size)",
+      "bottom_value": "8.33 BDT",
+      "groups": "15",
+      "second": "Meat (beef)",
+      "second_value": "752 BDT",
+      "top_vs_bottom": "185.4"
+    }
+  },
+  "top_items": {
+    "title": "Top 10 Commodities",
+    "type": "top_n",
+    "caption": "Highest: Fuel (gas) (1,544 BDT). Lowest: Lemon (medium size) (8.33 BDT).",
+    "note": "Showing the top 10 of 69.",
+    "facts": {
+      "top": "Fuel (gas)",
+      "top_value": "1,544 BDT",
+      "bottom": "Lemon (medium size)",
+      "bottom_value": "8.33 BDT",
+      "groups": "10",
+      "second": "Meat (beef)",
+      "second_value": "752 BDT",
+      "top_vs_bottom": "185.4"
+    }
+  },
+  "category_mix": {
+    "title": "Price Distribution by Category",
+    "type": "stacked_bar",
+    "caption": "Largest part overall: oil and fats. In Sep 2026: oil and fats, 100.0%.",
+    "note": "",
+    "facts": {
+      "largest_part": "oil and fats",
+      "parts": "8",
+      "latest_period": "Sep 2026",
+      "latest_largest_part": "oil and fats",
+      "latest_largest_share": "100.0%"
+    }
+  }
+}

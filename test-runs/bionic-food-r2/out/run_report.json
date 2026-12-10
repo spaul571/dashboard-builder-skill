@@ -1,0 +1,107 @@
+{
+  "time": "2026-11-20T21:51:20",
+  "request": "use@dashboard_builderskill for the wfp_food_prices_bgd.csv file.",
+  "harness": "bionic-app",
+  "model": "gpt-4o",
+  "python": "3.13.12",
+  "pythons_used": [
+    "C:\\Users\\iZUMi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+  ],
+  "skipped": [],
+  "warnings": [
+    "WARN no mixed averages: chart 'price_trend' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis. | chart 'category_mix' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis.",
+    "WARNING KPI 'Average Price' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis.",
+    "WARNING chart 'category_mix' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis.",
+    "WARNING chart 'price_trend' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis."
+  ],
+  "packages": {
+    "streamlit": "1.59.1",
+    "pandas": "3.0.1",
+    "plotly": "6.9.0",
+    "pyarrow": "25.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "data": {
+    "file": "wfp_food_prices_bgd.csv",
+    "rows": 34490,
+    "columns": 16,
+    "hints": [
+      "'date' holds dates stored as text: clean_data.py turns them into dates.",
+      "'market_id' looks like an ID: use it for labels or counts, not as a measure.",
+      "'commodity_id' looks like an ID: use it for labels or counts, not as a measure.",
+      "'unit' has 8 different units (100 KG, KG, L): never add or average values across units. Filter or chart one unit at a time.",
+      "'priceflag' has values that look like totals or averages (actual,aggregate, aggregate; 9,208 rows) mixed with detail rows. Sums would count them twice: drop them, or keep only them (plan steps 'drop_rows' / 'keep_rows').",
+      "'currency' has one value only (BDT): it adds no information (plan step 'drop_columns')."
+    ]
+  },
+  "cleaning": {
+    "rows_in": 34490,
+    "rows_out": 25282,
+    "steps": [
+      "trim text: 76 text cells trimmed (extra spaces, stray quotes, blanks) in commodity",
+      "dates stored as text: 'date' converted",
+      "plan: drop_rows: column=priceflag, contains=aggregate"
+    ]
+  },
+  "dashboard": {
+    "title": "Food Prices in Bangladesh",
+    "charts": [
+      {
+        "type": "line",
+        "title": "Price Trend over Time"
+      },
+      {
+        "type": "bar",
+        "title": "Average Price by Commodity"
+      },
+      {
+        "type": "top_n",
+        "title": "Top 10 Commodities"
+      },
+      {
+        "type": "stacked_bar",
+        "title": "Price Distribution by Category"
+      }
+    ],
+    "kpis": [
+      "Average Price",
+      "Distinct Items",
+      "Market Count"
+    ],
+    "filters": [
+      "Commodity",
+      "Category",
+      "Region"
+    ]
+  },
+  "outputs": {
+    "dashboard": "out\\dashboard",
+    "page": "out\\page\\index.html"
+  },
+  "checks": {
+    "check_app.py": {
+      "ok": true,
+      "notes": [
+        "WARN no mixed averages: chart 'price_trend' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis. | chart 'category_mix' takes the mean of 'price' across 'commodity' values whose typical levels differ a lot (medians 7 to 1,480), so the result mixes different things. Make 'commodity' a select filter (one value at a time), or show 'commodity' on the chart's x axis."
+      ]
+    },
+    "check_page.py": {
+      "ok": true,
+      "notes": []
+    }
+  },
+  "problems": [
+    {
+      "script": "check_app.py",
+      "problem": "FAIL app runs headless: 'Column not found: None'; FAIL filters can be changed: 'Column not found: None'; 'Column not found: None'; 'Column not found: None'",
+      "fixed": true
+    },
+    {
+      "script": "build_page.py",
+      "problem": "narrative not found: work\\narrative.json",
+      "fixed": true
+    }
+  ],
+  "commands": 15,
+  "minutes": 4.0
+}

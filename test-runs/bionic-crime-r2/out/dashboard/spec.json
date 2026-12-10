@@ -1,0 +1,84 @@
+{
+  "title": "Bangladesh Crime Statistics (2019-2026)",
+  "subtitle": "A comprehensive analysis of crime trends, types, and regional distribution.",
+  "source": "crime_data",
+  "date": "Month Tag",
+  "filters": [
+    {
+      "column": "Crime Category",
+      "type": "multiselect",
+      "label": "Crime Category"
+    },
+    {
+      "column": "Month Tag",
+      "type": "date_range",
+      "label": "Reporting Period"
+    }
+  ],
+  "kpis": [
+    {
+      "label": "Total Cases",
+      "agg": "sum",
+      "column": "Count",
+      "id": "total_cases"
+    },
+    {
+      "label": "Reported Records",
+      "agg": "count",
+      "id": "reported_records"
+    },
+    {
+      "label": "Case Intensity",
+      "agg": "mean",
+      "column": "Count",
+      "id": "case_intensity"
+    }
+  ],
+  "charts": [
+    {
+      "id": "trend_line",
+      "type": "line",
+      "title": "Trend of Crime Cases Over Time",
+      "x": "Month Tag",
+      "y": "Count",
+      "agg": "sum",
+      "freq": "month",
+      "y_label": "Number of Cases",
+      "x_label": "Month"
+    },
+    {
+      "id": "top_categories",
+      "type": "top_n",
+      "title": "Top 10 Crime Categories",
+      "x": "Crime Category",
+      "y": "Count",
+      "agg": "sum",
+      "n": 10,
+      "y_label": "Case Count",
+      "x_label": "Crime Category"
+    },
+    {
+      "id": "unit_comparison",
+      "type": "bar",
+      "title": "Crime Volume by Police Unit",
+      "x": "Police Unit",
+      "y": "Count",
+      "agg": "sum",
+      "y_label": "Total Case Count",
+      "n": 15,
+      "x_label": "Police Unit"
+    },
+    {
+      "id": "category_share",
+      "type": "stacked_bar",
+      "title": "Distribution of Crime Categories Over Time",
+      "x": "Month Tag",
+      "color": "Crime Category",
+      "y": "Count",
+      "agg": "sum",
+      "freq": "month",
+      "y_label": "Total Count",
+      "x_label": "Month"
+    }
+  ]
+}

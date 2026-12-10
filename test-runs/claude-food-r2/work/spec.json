@@ -1,0 +1,32 @@
+{
+  "title": "Bangladesh food prices",
+  "subtitle": "Retail prices in taka (BDT) from World Food Programme market data. Pick one item at a time: its price is per the unit in its name.",
+  "source": "wfp_food_prices_bgd.csv (World Food Programme food prices for Bangladesh)",
+  "date": "date",
+  "filters": [
+    {"column": "commodity", "type": "select", "label": "Item (price per unit)", "default": "Rice (coarse), per kg"},
+    {"column": "division", "type": "multiselect", "label": "Division"},
+    {"column": "date", "type": "date_range", "label": "Months"}
+  ],
+  "kpis": [
+    {"id": "median_price", "label": "Median price", "column": "price", "agg": "median", "unit": "BDT"},
+    {"id": "median_usd", "label": "Median price in US dollars", "column": "usdprice", "agg": "median", "unit": "USD"},
+    {"id": "markets", "label": "Markets", "column": "market", "agg": "nunique"},
+    {"id": "records", "label": "Price records", "agg": "count"}
+  ],
+  "charts": [
+    {"id": "trend", "type": "line", "title": "Retail price over time", "x": "date", "freq": "month",
+     "y": "price", "agg": "median", "unit": "BDT", "y_label": "Median price across markets (BDT)", "x_label": "Month",
+     "wide": true},
+    {"id": "regions", "type": "heatmap", "title": "Median price by division and year", "x": "date", "freq": "year",
+     "y": "division", "value": "price", "agg": "median", "unit": "BDT", "x_label": "Year"},
+    {"id": "top_markets", "type": "top_n", "title": "Most expensive markets in 2025", "x": "market", "y": "price",
+     "agg": "median", "n": 10, "unit": "BDT", "where": [{"column": "date", "min": "2025-01-01", "max": "2025-12-31"}],
+     "y_label": "Median price in 2025 (BDT)", "x_label": "Market"},
+    {"id": "spread", "type": "box", "title": "Price spread by division in 2025", "x": "division", "y": "price",
+     "unit": "BDT", "where": [{"column": "date", "min": "2025-01-01", "max": "2025-12-31"}],
+     "y_label": "Price (BDT)", "x_label": "Division"},
+    {"id": "seasonal", "type": "calendar", "title": "Median price by month and year", "x": "date", "value": "price",
+     "agg": "median", "unit": "BDT"}
+  ]
+}

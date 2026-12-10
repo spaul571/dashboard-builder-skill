@@ -1,0 +1,90 @@
+{
+  "time": "2026-11-20T21:00:58",
+  "request": "dev regression",
+  "harness": "direct run of the scripts (no agent)",
+  "model": "none",
+  "python": "3.13.12",
+  "pythons_used": [
+    "F:\\Projects\\DataVisualizationSkill\\.venv\\Scripts\\python.exe"
+  ],
+  "skipped": [],
+  "warnings": [],
+  "packages": {
+    "streamlit": "1.67.0",
+    "pandas": "3.1.1",
+    "plotly": "7.1.0",
+    "pyarrow": "26.0.1",
+    "openpyxl": "3.1.5"
+  },
+  "data": {
+    "file": "Bangladesh_Crime_Statistics_Jan2019-Sep2026.xlsx",
+    "rows": 1581,
+    "columns": 22,
+    "hints": [
+      "17 number columns: if they measure the same thing (for example one column per crime type), reshape them into long form with plan step 'melt' to chart and filter them together. Leave out columns that are totals of the others.",
+      "'Recovery Total', 'Total Cases' look like totals of other columns: never add them to those columns."
+    ]
+  },
+  "cleaning": {
+    "rows_in": 1581,
+    "rows_out": 23715,
+    "steps": [
+      "plan: drop_columns: columns=['Recovery Total', 'Total Cases', 'Year', 'Month']",
+      "plan: melt: id_columns=['Month Tag', 'Police Unit', 'Unit Type'], name=Crime type, value=Cases (15 columns into 'Crime type' and 'Cases')",
+      "plan: map_values: column=Crime type, map={'Recovery Cases - Arms Act': 'Arms Act (recovery)', 'Recov… (6,324 cells changed)",
+      "plan: rename: columns={'Month Tag': 'Month'}"
+    ]
+  },
+  "dashboard": {
+    "title": "Bangladesh crime cases",
+    "charts": [
+      {
+        "type": "line",
+        "title": "Cases per month"
+      },
+      {
+        "type": "top_n",
+        "title": "Police units with the most cases"
+      },
+      {
+        "type": "stacked_bar",
+        "title": "Crime mix by year"
+      },
+      {
+        "type": "heatmap",
+        "title": "Cases by unit and crime type"
+      },
+      {
+        "type": "calendar",
+        "title": "Cases by month and year"
+      }
+    ],
+    "kpis": [
+      "Cases",
+      "Murder share",
+      "Police units"
+    ],
+    "filters": [
+      "Crime type",
+      "Unit Type",
+      "Months"
+    ]
+  },
+  "outputs": {
+    "dashboard": "out\\dashboard",
+    "page": "out\\page\\index.html"
+  },
+  "checks": {
+    "check_app.py": {
+      "ok": true,
+      "notes": []
+    },
+    "check_page.py": {
+      "ok": true,
+      "notes": []
+    }
+  },
+  "problems": [],
+  "commands": 10,
+  "minutes": 339.7
+}

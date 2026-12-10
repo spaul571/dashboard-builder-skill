@@ -1,0 +1,15 @@
+[
+  {"op": "rename", "columns": {"datetime": "time_utc"}},
+  {"op": "keep_rows", "column": "time_utc", "max": "2017-09-30 23:59:59"},
+  {"op": "melt", "id_columns": ["time_utc"], "name": "city", "value": "temperature_k"},
+  {"op": "missing", "column": "temperature_k", "strategy": "drop"},
+  {"op": "derive", "column": "kelvin_offset", "ratio": ["temperature_k", "temperature_k"], "scale": 273.15},
+  {"op": "derive", "column": "temperature_c", "difference": ["temperature_k", "kelvin_offset"]},
+  {"op": "derive", "column": "season", "from": "time_utc", "part": "month_name"},
+  {"op": "map_values", "column": "season", "map": {
+    "Dec": "Winter", "Jan": "Winter", "Feb": "Winter",
+    "Mar": "Spring", "Apr": "Spring", "May": "Spring",
+    "Jun": "Summer", "Jul": "Summer", "Aug": "Summer",
+    "Sep": "Autumn", "Oct": "Autumn", "Nov": "Autumn"}},
+  {"op": "drop_columns", "columns": ["temperature_k", "kelvin_offset"]}
+]

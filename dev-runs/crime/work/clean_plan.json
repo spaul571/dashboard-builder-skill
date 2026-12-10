@@ -1,0 +1,6 @@
+[
+  {"op": "drop_columns", "columns": ["Recovery Total", "Total Cases", "Year", "Month"]},
+  {"op": "melt", "id_columns": ["Month Tag", "Police Unit", "Unit Type"], "name": "Crime type", "value": "Cases"},
+  {"op": "map_values", "column": "Crime type", "map": {"Recovery Cases - Arms Act": "Arms Act (recovery)", "Recovery Cases - Explosive Act": "Explosive Act (recovery)", "Recovery Cases - Narcotics": "Narcotics (recovery)", "Recovery Cases - Smuggling": "Smuggling (recovery)"}},
+  {"op": "rename", "columns": {"Month Tag": "Month"}}
+]

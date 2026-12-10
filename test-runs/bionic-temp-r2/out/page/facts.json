@@ -1,0 +1,68 @@
+{
+  "data": {
+    "rows": "45,253",
+    "columns": "37",
+    "first": "Oct 2012",
+    "last": "Nov 2017",
+    "source": "work/clean.parquet",
+    "rows_original": "45,253"
+  },
+  "kpi": {
+    "new_york_max": "310",
+    "los_angeles_max": "315",
+    "miami_max": "309"
+  },
+  "ny_trend": {
+    "title": "New York Trend",
+    "type": "line",
+    "caption": "Latest 290 (Oct 2017), +1.0% on a year earlier. Peak 299 in Jul 2013.",
+    "note": "793 rows without datetime or New York are left out.",
+    "facts": {
+      "first": "288",
+      "first_period": "Oct 2012",
+      "last": "290",
+      "last_period": "Oct 2017",
+      "change_pct": "+0.9%",
+      "peak": "299",
+      "peak_period": "Jul 2013",
+      "low": "266",
+      "low_period": "Feb 2015",
+      "mean": "285",
+      "periods": "61",
+      "yoy_pct": "+1.0%",
+      "year_ago": "287"
+    }
+  },
+  "la_peaks": {
+    "title": "Los Angeles Peak Moments",
+    "type": "top_n",
+    "caption": "Highest: 2012-10-01 (292). Lowest: 2015-01-02 14:00:00 (267).",
+    "note": "3 rows without Los Angeles are left out. Showing the top 10 of 45250.",
+    "facts": {
+      "top": "2012-10-01",
+      "top_value": "292",
+      "bottom": "2015-01-02 14:00:00",
+      "bottom_value": "267",
+      "groups": "10",
+      "second": "2012-10-01",
+      "second_value": "292",
+      "top_vs_bottom": "1.1"
+    }
+  },
+  "mi_summary": {
+    "title": "Miami Analysis",
+    "type": "bar",
+    "caption": "Highest: 2012-10-02 (300). Lowest: 2015-02-20 11:00:00 (275).",
+    "note": "805 rows without Miami are left out. Showing the top 15 of 44448.",
+    "facts": {
+      "top": "2012-10-02",
+      "top_value": "300",
+      "bottom": "2015-02-20 11:00:00",
+      "bottom_value": "275",
+      "groups": "15",
+      "second": "2012-10-02",
+      "second_value": "300",
+      "top_vs_bottom": "1.1"
+    }
+  }
+}

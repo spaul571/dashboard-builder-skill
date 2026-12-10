@@ -1,0 +1,33 @@
+{
+  "title": "Temperatures in 36 cities",
+  "subtitle": "Hourly readings, October 2012 to September 2017, converted from Kelvin to °C. Times are UTC.",
+  "source": "temperature.csv",
+  "date": "time_utc",
+  "filters": [
+    {"column": "city", "type": "multiselect", "label": "City"},
+    {"column": "time_utc", "type": "date_range", "label": "Period"}
+  ],
+  "kpis": [
+    {"id": "avg", "label": "Average temperature", "column": "temperature_c", "agg": "mean", "unit": "°C"},
+    {"id": "high", "label": "Highest reading", "column": "temperature_c", "agg": "max", "unit": "°C"},
+    {"id": "low", "label": "Lowest reading", "column": "temperature_c", "agg": "min", "unit": "°C"},
+    {"id": "cities", "label": "Cities", "column": "city", "agg": "nunique"}
+  ],
+  "charts": [
+    {"id": "calendar", "type": "calendar", "title": "Average temperature by month and year",
+     "x": "time_utc", "value": "temperature_c", "agg": "mean", "unit": "°C",
+     "y_label": "Average temperature (°C)", "wide": true},
+    {"id": "warmest", "type": "top_n", "title": "Warmest cities on average",
+     "x": "city", "y": "temperature_c", "agg": "mean", "n": 10, "unit": "°C",
+     "x_label": "City", "y_label": "Average temperature (°C)"},
+    {"id": "coldest", "type": "bar", "title": "Coldest cities on average",
+     "x": "city", "y": "temperature_c", "agg": "mean", "n": 10, "sort": "asc", "unit": "°C",
+     "x_label": "City", "y_label": "Average temperature (°C)"},
+    {"id": "seasons", "type": "box", "title": "Spread of hourly temperatures by season",
+     "x": "season", "y": "temperature_c", "unit": "°C",
+     "x_label": "Season (winter = Dec to Feb)", "y_label": "Temperature (°C)"},
+    {"id": "distribution", "type": "histogram", "title": "How often each temperature occurs",
+     "x": "temperature_c", "unit": "°C",
+     "x_label": "Temperature (°C)", "y_label": "Hourly readings"}
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "data": {
+    "rows": "3,695",
+    "columns": "15",
+    "scope": "Item (price per unit): Rice (coarse), per kg",
+    "first": "Jan 2004",
+    "last": "Jul 2026",
+    "source": "wfp_food_prices_bgd.csv (World Food Programme food prices for Bangladesh)",
+    "rows_original": "34,490",
+    "rows_removed": "867"
+  },
+  "kpi": {
+    "median_price": "45 BDT",
+    "median_usd": "0.44 USD",
+    "markets": "86",
+    "records": "3,695"
+  },
+  "trend": {
+    "title": "Retail price over time",
+    "type": "line",
+    "caption": "Latest 49 BDT (Jul 2026), −8.6% on a year earlier. Peak 53.6 BDT in Jul 2025.",
+    "note": "4 months without data are shown as gaps.",
+    "facts": {
+      "first": "14 BDT",
+      "first_period": "Jan 2004",
+      "last": "49 BDT",
+      "last_period": "Jul 2026",
+      "change_pct": "+250%",
+      "peak": "53.6 BDT",
+      "peak_period": "Jul 2025",
+      "low": "14 BDT",
+      "low_period": "Jan 2004",
+      "mean": "32.5 BDT",
+      "periods": "267",
+      "yoy_pct": "−8.6%",
+      "year_ago": "53.6 BDT"
+    }
+  },
+  "regions": {
+    "title": "Median price by division and year",
+    "type": "heatmap",
+    "caption": "Highest: Barisal, 2025 (56.0 BDT). Lowest: Dhaka, 2004 (14 BDT).",
+    "note": "",
+    "facts": {
+      "max_x": "2025",
+      "max_y": "Barisal",
+      "max_value": "56.0 BDT",
+      "min_x": "2004",
+      "min_y": "Dhaka",
+      "min_value": "14 BDT"
+    }
+  },
+  "top_markets": {
+    "title": "Most expensive markets in 2025",
+    "type": "top_n",
+    "caption": "Highest: Munshiganj Sadar (59.8 BDT). Lowest: Naogaon Sadar (41 BDT).",
+    "note": "Showing the top 10 of 41.",
+    "facts": {
+      "top": "Munshiganj Sadar",
+      "top_value": "59.8 BDT",
+      "bottom": "Naogaon Sadar",
+      "bottom_value": "41 BDT",
+      "groups": "10",
+      "second": "Barisal Sadar",
+      "second_value": "58.3 BDT",
+      "top_vs_bottom": "1.5"
+    }
+  },
+  "spread": {
+    "title": "Price spread by division in 2025",
+    "type": "box",
+    "caption": "Highest median: Barisal (56.0 BDT). Lowest: Rajshahi (47 BDT).",
+    "note": "",
+    "facts": {
+      "highest_group": "Barisal",
+      "highest_median": "56.0 BDT",
+      "lowest_group": "Rajshahi",
+      "lowest_median": "47 BDT",
+      "groups": "8"
+    }
+  },
+  "seasonal": {
+    "title": "Median price by month and year",
+    "type": "calendar",
+    "caption": "On average Jul is highest (33.2 BDT) and Jan lowest (31.5 BDT). Highest single month: Jul 2025 (53.6 BDT).",
+    "note": "",
+    "facts": {
+      "peak_month": "Jul",
+      "peak_month_value": "33.2 BDT",
+      "low_month": "Jan",
+      "low_month_value": "31.5 BDT",
+      "peak_cell": "Jul 2025",
+      "peak_cell_value": "53.6 BDT"
+    }
+  }
+}

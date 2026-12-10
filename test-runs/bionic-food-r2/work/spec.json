@@ -1,0 +1,26 @@
+{
+  "title": "Food Prices in Bangladesh",
+  "subtitle": "Tracking market prices of essential commodities",
+  "source": "wfp_food_prices_bgd.csv",
+  "date": "date",
+  "filters": [
+    {"column": "commodity", "type": "multiselect", "label": "Commodity"},
+    {"column": "category", "type": "multiselect", "label": "Category"},
+    {"column": "admin1", "type": "select", "label": "Region"}
+  ],
+  "kpis": [
+    {"label": "Average Price", "column": "price", "agg": "mean", "unit": "BDT"},
+    {"label": "Distinct Items", "agg": "nunique", "column": "commodity"},
+    {"label": "Market Count", "agg": "count", "column": "market"}
+  ],
+  "charts": [
+    {"id": "price_trend", "type": "line", "title": "Price Trend over Time", "x": "date", "freq": "month",
+     "y": "price", "agg": "mean", "unit": "BDT", "y_label": "Avg Price (BDT)", "wide": true},
+    {"id": "commodity_comparison", "type": "bar", "title": "Average Price by Commodity", "x": "commodity", "y": "price",
+     "agg": "mean", "unit": "BDT", "y_label": "Avg Price (BDT)", "x_label": "Commodity"},
+    {"id": "top_items", "type": "top_n", "title": "Top 10 Commodities", "x": "commodity", "y": "price",
+     "agg": "mean", "n": 10, "unit": "BDT", "y_label": "Avg Price (BDT)", "x_label": "Commodity"},
+    {"id": "category_mix", "type": "stacked_bar", "title": "Price Distribution by Category", "x": "date",
+     "freq": "month", "color": "category", "y": "price", "agg": "mean", "unit": "BDT", "y_label": "Avg Price (BDT)"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "headline": "Essential Food Prices in Bangladesh show significant volatility",
+  "standfirst": "Tracking food price dynamics from {data.first} to {data.last}.",
+  "sections": [
+    {
+      "chart": "price_trend",
+      "heading": "Rising trends over the years",
+      "text": "The lowest prices were seen in {price_trend.low_period} at {price_trend.low}.\n\nSince then, prices have climbed to {price_trend.last} as of {price_trend.last_period}, a significant increase of {price_trend.yoy_pct} compared to the previous year."
+    },
+    {
+      "chart": "commodity_comparison",
+      "heading": "Wide price gaps across commodities",
+      "text": "Prices vary significantly by item, with {commodity_comparison.top} being much more expensive than {commodity_comparison.bottom}. The top two items are {commodity_comparison.top} and {commodity_comparison.second}."
+    },
+    {
+      "chart": "category_mix",
+      "heading": "Distribution across categories",
+      "text": "The most prominent category is {category_mix.largest_part}. In the latest data from {category_mix.latest_period}, this category represented {category_mix.latest_largest_share} of the mix."
+    }
+  ],
+  "closing": "These prices are sourced from local markets and exclude several items with missing values in our dataset."
+}

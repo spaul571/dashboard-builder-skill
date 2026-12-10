@@ -1,0 +1,25 @@
+{
+  "title": "Loan portfolio",
+  "subtitle": "Disbursements and non-performing loans (NPL) by month, branch and product",
+  "source": "loans.csv",
+  "date": "disbursement_date",
+  "filters": [
+    {"column": "product_type", "type": "multiselect", "label": "Product type"},
+    {"column": "disbursement_date", "type": "date_range", "label": "Months"}
+  ],
+  "kpis": [
+    {"label": "Total disbursed", "column": "amount", "agg": "sum", "unit": "BDT"},
+    {"label": "Loans", "agg": "count"},
+    {"label": "NPL share", "column": "outstanding", "agg": "share", "of": {"column": "status", "in": ["NPL"]}}
+  ],
+  "charts": [
+    {"id": "trend", "type": "line", "title": "Monthly disbursement", "x": "disbursement_date", "freq": "month",
+     "y": "amount", "agg": "sum", "unit": "BDT", "y_label": "Disbursed (BDT)", "wide": true},
+    {"id": "npl", "type": "bar", "title": "NPL % by branch", "x": "branch", "y": "outstanding",
+     "agg": "share", "of": {"column": "status", "in": ["NPL"]}, "y_label": "NPL (% of outstanding)", "x_label": "Branch"},
+    {"id": "borrowers", "type": "top_n", "title": "Top 10 borrowers", "x": "borrower", "y": "amount",
+     "agg": "sum", "n": 10, "unit": "BDT", "y_label": "Disbursed (BDT)", "x_label": "Borrower"},
+    {"id": "products", "type": "stacked_bar", "title": "Disbursement by product type", "x": "disbursement_date",
+     "freq": "quarter", "color": "product_type", "y": "amount", "agg": "sum", "unit": "BDT", "y_label": "Disbursed (BDT)"}
+  ]
+}

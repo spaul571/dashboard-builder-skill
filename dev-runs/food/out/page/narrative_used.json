@@ -1,0 +1,32 @@
+{
+  "headline": "Coarse rice costs more than in 2020, and the price depends on the market",
+  "standfirst": "A kilogram of coarse rice cost {trend.first} on average in {trend.first_period} and {trend.last} in {trend.last_period} ({trend.change_pct}). The price peaked at {trend.peak} in {trend.peak_period}.",
+  "sections": [
+    {
+      "chart": "trend",
+      "heading": "Up since 2020, with long gaps in the record",
+      "text": "The average retail price rose from {trend.first} in {trend.first_period} to a peak of {trend.peak} in {trend.peak_period}. In {trend.last_period} it stood at {trend.last}, {trend.yoy_pct} on a year earlier.\n\nThe line breaks because WFP's market reports for coarse rice are missing for many months. Those months are left blank, not guessed."
+    },
+    {
+      "chart": "divisions",
+      "heading": "Small differences between divisions",
+      "text": "Over the whole period, the average price was highest in {divisions.top} ({divisions.top_value}) and {divisions.second} ({divisions.second_value}), and lowest in {divisions.bottom} ({divisions.bottom_value})."
+    },
+    {
+      "chart": "markets",
+      "heading": "Single markets differ more",
+      "text": "{markets.top} tops the list at {markets.top_value}, followed by {markets.second} at {markets.second_value}. The cheapest market on record, {markets.bottom}, averaged {markets.bottom_value}."
+    },
+    {
+      "chart": "spread",
+      "heading": "The spread within each division",
+      "text": "The median price was highest in {spread.highest_group} ({spread.highest_median}) and lowest in {spread.lowest_group} ({spread.lowest_median})."
+    },
+    {
+      "chart": "season",
+      "heading": "Too few months to see a season",
+      "text": "With only {trend.periods} months of reports, the month-by-year grid is patchy, so no seasonal pattern can be read from it. The dearest single month was {season.peak_cell}, at {season.peak_cell_value}."
+    }
+  ],
+  "closing": "These are averages of the markets WFP monitored each month, and the set of markets changed over time, so compare months with care."
+}

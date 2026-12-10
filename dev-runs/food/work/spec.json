@@ -1,0 +1,23 @@
+{
+  "title": "Bangladesh food prices",
+  "subtitle": "Retail prices from WFP market monitoring, by commodity, market and month",
+  "source": "WFP, Bangladesh - Food Prices (HDX, CC BY-IGO)",
+  "date": "date",
+  "filters": [
+    {"column": "commodity", "type": "select", "default": "Rice (coarse)", "label": "Commodity"},
+    {"column": "division", "type": "multiselect", "label": "Division"},
+    {"column": "date", "type": "date_range", "label": "Months"}
+  ],
+  "kpis": [
+    {"label": "Average price", "column": "price_bdt", "agg": "mean", "unit": "BDT"},
+    {"label": "Markets", "column": "market", "agg": "nunique"},
+    {"label": "Price reports", "agg": "count"}
+  ],
+  "charts": [
+    {"id": "trend", "type": "line", "x": "date", "y": "price_bdt", "agg": "mean", "unit": "BDT", "y_label": "Average price (BDT)", "title": "Average retail price by month", "ma": 3, "wide": true},
+    {"id": "divisions", "type": "bar", "x": "division", "y": "price_bdt", "agg": "mean", "unit": "BDT", "y_label": "Average price (BDT)", "x_label": "Division", "title": "Average price by division"},
+    {"id": "markets", "type": "top_n", "x": "market", "y": "price_bdt", "agg": "mean", "unit": "BDT", "n": 10, "y_label": "Average price (BDT)", "x_label": "Market", "title": "Ten most expensive markets"},
+    {"id": "spread", "type": "box", "x": "division", "y": "price_bdt", "unit": "BDT", "y_label": "Price (BDT)", "x_label": "Division", "title": "Spread of prices in each division"},
+    {"id": "season", "type": "calendar", "x": "date", "value": "price_bdt", "agg": "mean", "unit": "BDT", "y_label": "Average price (BDT)", "title": "Average price by month and year"}
+  ]
+}

@@ -1,0 +1,256 @@
+Crime type,Police Unit,Total Cases
+Dacoity,DMP,241.0
+Dacoity,CMP,41.0
+Dacoity,KMP,21.0
+Dacoity,RMP,9.0
+Dacoity,BMP,21.0
+Dacoity,SMP,26.0
+Dacoity,RPMP,11.0
+Dacoity,GMP,135.0
+Dacoity,Dhaka Range,1106.0
+Dacoity,Mymensingh Range,53.0
+Dacoity,Chittagong Range,689.0
+Dacoity,Sylhet Range,170.0
+Dacoity,Khulna Range,209.0
+Dacoity,Barishal Range,215.0
+Dacoity,Rajshahi Range,209.0
+Dacoity,Rangpur Range,101.0
+Dacoity,Railway Range,7.0
+Robbery,DMP,1742.0
+Robbery,CMP,667.0
+Robbery,KMP,100.0
+Robbery,RMP,253.0
+Robbery,BMP,66.0
+Robbery,SMP,103.0
+Robbery,RPMP,40.0
+Robbery,GMP,332.0
+Robbery,Dhaka Range,2179.0
+Robbery,Mymensingh Range,256.0
+Robbery,Chittagong Range,1484.0
+Robbery,Sylhet Range,345.0
+Robbery,Khulna Range,705.0
+Robbery,Barishal Range,268.0
+Robbery,Rajshahi Range,840.0
+Robbery,Rangpur Range,346.0
+Robbery,Railway Range,187.0
+Murder,DMP,1886.0
+Murder,CMP,543.0
+Murder,KMP,177.0
+Murder,RMP,172.0
+Murder,BMP,135.0
+Murder,SMP,198.0
+Murder,RPMP,97.0
+Murder,GMP,549.0
+Murder,Dhaka Range,5898.0
+Murder,Mymensingh Range,1738.0
+Murder,Chittagong Range,4964.0
+Murder,Sylhet Range,1609.0
+Murder,Khulna Range,2439.0
+Murder,Barishal Range,1109.0
+Murder,Rajshahi Range,2805.0
+Murder,Rangpur Range,2007.0
+Murder,Railway Range,114.0
+Speedy Trial,DMP,1059.0
+Speedy Trial,CMP,754.0
+Speedy Trial,KMP,52.0
+Speedy Trial,RMP,38.0
+Speedy Trial,BMP,99.0
+Speedy Trial,SMP,523.0
+Speedy Trial,RPMP,84.0
+Speedy Trial,GMP,141.0
+Speedy Trial,Dhaka Range,1250.0
+Speedy Trial,Mymensingh Range,595.0
+Speedy Trial,Chittagong Range,890.0
+Speedy Trial,Sylhet Range,247.0
+Speedy Trial,Khulna Range,591.0
+Speedy Trial,Barishal Range,513.0
+Speedy Trial,Rajshahi Range,534.0
+Speedy Trial,Rangpur Range,179.0
+Speedy Trial,Railway Range,15.0
+Riot,DMP,169.0
+Riot,CMP,13.0
+Riot,KMP,1.0
+Riot,RMP,14.0
+Riot,BMP,6.0
+Riot,SMP,4.0
+Riot,RPMP,2.0
+Riot,GMP,0.0
+Riot,Dhaka Range,20.0
+Riot,Mymensingh Range,0.0
+Riot,Chittagong Range,43.0
+Riot,Sylhet Range,1.0
+Riot,Khulna Range,10.0
+Riot,Barishal Range,5.0
+Riot,Rajshahi Range,0.0
+Riot,Rangpur Range,0.0
+Riot,Railway Range,5.0
+Woman & Child Repression,DMP,14906.0
+Woman & Child Repression,CMP,4889.0
+Woman & Child Repression,KMP,1295.0
+Woman & Child Repression,RMP,1494.0
+Woman & Child Repression,BMP,1425.0
+Woman & Child Repression,SMP,1674.0
+Woman & Child Repression,RPMP,1201.0
+Woman & Child Repression,GMP,2984.0
+Woman & Child Repression,Dhaka Range,26998.0
+Woman & Child Repression,Mymensingh Range,13298.0
+Woman & Child Repression,Chittagong Range,19959.0
+Woman & Child Repression,Sylhet Range,6937.0
+Woman & Child Repression,Khulna Range,14668.0
+Woman & Child Repression,Barishal Range,12450.0
+Woman & Child Repression,Rajshahi Range,19531.0
+Woman & Child Repression,Rangpur Range,19563.0
+Woman & Child Repression,Railway Range,77.0
+Kidnapping,DMP,846.0
+Kidnapping,CMP,230.0
+Kidnapping,KMP,54.0
+Kidnapping,RMP,119.0
+Kidnapping,BMP,69.0
+Kidnapping,SMP,53.0
+Kidnapping,RPMP,99.0
+Kidnapping,GMP,315.0
+Kidnapping,Dhaka Range,906.0
+Kidnapping,Mymensingh Range,257.0
+Kidnapping,Chittagong Range,841.0
+Kidnapping,Sylhet Range,125.0
+Kidnapping,Khulna Range,266.0
+Kidnapping,Barishal Range,152.0
+Kidnapping,Rajshahi Range,306.0
+Kidnapping,Rangpur Range,313.0
+Kidnapping,Railway Range,13.0
+Police Assault,DMP,601.0
+Police Assault,CMP,229.0
+Police Assault,KMP,42.0
+Police Assault,RMP,82.0
+Police Assault,BMP,37.0
+Police Assault,SMP,147.0
+Police Assault,RPMP,16.0
+Police Assault,GMP,141.0
+Police Assault,Dhaka Range,885.0
+Police Assault,Mymensingh Range,198.0
+Police Assault,Chittagong Range,828.0
+Police Assault,Sylhet Range,304.0
+Police Assault,Khulna Range,237.0
+Police Assault,Barishal Range,154.0
+Police Assault,Rajshahi Range,356.0
+Police Assault,Rangpur Range,242.0
+Police Assault,Railway Range,5.0
+Burglary,DMP,4799.0
+Burglary,CMP,1166.0
+Burglary,KMP,309.0
+Burglary,RMP,317.0
+Burglary,BMP,450.0
+Burglary,SMP,359.0
+Burglary,RPMP,91.0
+Burglary,GMP,315.0
+Burglary,Dhaka Range,3617.0
+Burglary,Mymensingh Range,566.0
+Burglary,Chittagong Range,3709.0
+Burglary,Sylhet Range,504.0
+Burglary,Khulna Range,1621.0
+Burglary,Barishal Range,1379.0
+Burglary,Rajshahi Range,697.0
+Burglary,Rangpur Range,1175.0
+Burglary,Railway Range,4.0
+Theft,DMP,11043.0
+Theft,CMP,2406.0
+Theft,KMP,833.0
+Theft,RMP,781.0
+Theft,BMP,709.0
+Theft,SMP,1054.0
+Theft,RPMP,873.0
+Theft,GMP,1157.0
+Theft,Dhaka Range,10175.0
+Theft,Mymensingh Range,3867.0
+Theft,Chittagong Range,8778.0
+Theft,Sylhet Range,4114.0
+Theft,Khulna Range,6409.0
+Theft,Barishal Range,2347.0
+Theft,Rajshahi Range,5931.0
+Theft,Rangpur Range,5858.0
+Theft,Railway Range,976.0
+Other Cases,DMP,49377.0
+Other Cases,CMP,13153.0
+Other Cases,KMP,3119.0
+Other Cases,RMP,4787.0
+Other Cases,BMP,4231.0
+Other Cases,SMP,6214.0
+Other Cases,RPMP,4042.0
+Other Cases,GMP,7491.0
+Other Cases,Dhaka Range,98366.0
+Other Cases,Mymensingh Range,44332.0
+Other Cases,Chittagong Range,91170.0
+Other Cases,Sylhet Range,34135.0
+Other Cases,Khulna Range,59164.0
+Other Cases,Barishal Range,39316.0
+Other Cases,Rajshahi Range,61762.0
+Other Cases,Rangpur Range,67649.0
+Other Cases,Railway Range,1120.0
+Arms Act (recovery),DMP,981.0
+Arms Act (recovery),CMP,1883.0
+Arms Act (recovery),KMP,178.0
+Arms Act (recovery),RMP,104.0
+Arms Act (recovery),BMP,62.0
+Arms Act (recovery),SMP,85.0
+Arms Act (recovery),RPMP,52.0
+Arms Act (recovery),GMP,299.0
+Arms Act (recovery),Dhaka Range,1586.0
+Arms Act (recovery),Mymensingh Range,228.0
+Arms Act (recovery),Chittagong Range,4229.0
+Arms Act (recovery),Sylhet Range,223.0
+Arms Act (recovery),Khulna Range,1329.0
+Arms Act (recovery),Barishal Range,260.0
+Arms Act (recovery),Rajshahi Range,2060.0
+Arms Act (recovery),Rangpur Range,165.0
+Arms Act (recovery),Railway Range,45.0
+Explosive Act (recovery),DMP,597.0
+Explosive Act (recovery),CMP,50.0
+Explosive Act (recovery),KMP,15.0
+Explosive Act (recovery),RMP,123.0
+Explosive Act (recovery),BMP,12.0
+Explosive Act (recovery),SMP,69.0
+Explosive Act (recovery),RPMP,4.0
+Explosive Act (recovery),GMP,48.0
+Explosive Act (recovery),Dhaka Range,470.0
+Explosive Act (recovery),Mymensingh Range,132.0
+Explosive Act (recovery),Chittagong Range,320.0
+Explosive Act (recovery),Sylhet Range,33.0
+Explosive Act (recovery),Khulna Range,343.0
+Explosive Act (recovery),Barishal Range,122.0
+Explosive Act (recovery),Rajshahi Range,701.0
+Explosive Act (recovery),Rangpur Range,31.0
+Explosive Act (recovery),Railway Range,2.0
+Narcotics (recovery),DMP,91612.0
+Narcotics (recovery),CMP,20256.0
+Narcotics (recovery),KMP,8430.0
+Narcotics (recovery),RMP,16151.0
+Narcotics (recovery),BMP,6057.0
+Narcotics (recovery),SMP,4601.0
+Narcotics (recovery),RPMP,4250.0
+Narcotics (recovery),GMP,9617.0
+Narcotics (recovery),Dhaka Range,87097.0
+Narcotics (recovery),Mymensingh Range,29391.0
+Narcotics (recovery),Chittagong Range,88057.0
+Narcotics (recovery),Sylhet Range,15484.0
+Narcotics (recovery),Khulna Range,53765.0
+Narcotics (recovery),Barishal Range,21172.0
+Narcotics (recovery),Rajshahi Range,83428.0
+Narcotics (recovery),Rangpur Range,39262.0
+Narcotics (recovery),Railway Range,2548.0
+Smuggling (recovery),DMP,1100.0
+Smuggling (recovery),CMP,293.0
+Smuggling (recovery),KMP,62.0
+Smuggling (recovery),RMP,697.0
+Smuggling (recovery),BMP,6.0
+Smuggling (recovery),SMP,960.0
+Smuggling (recovery),RPMP,7.0
+Smuggling (recovery),GMP,61.0
+Smuggling (recovery),Dhaka Range,369.0
+Smuggling (recovery),Mymensingh Range,2399.0
+Smuggling (recovery),Chittagong Range,2166.0
+Smuggling (recovery),Sylhet Range,2857.0
+Smuggling (recovery),Khulna Range,1736.0
+Smuggling (recovery),Barishal Range,47.0
+Smuggling (recovery),Rajshahi Range,4707.0
+Smuggling (recovery),Rangpur Range,2215.0
+Smuggling (recovery),Railway Range,315.0

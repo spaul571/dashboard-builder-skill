@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rows": "23,715",
+    "columns": "5",
+    "first": "Jan 2019",
+    "last": "Sep 2026",
+    "source": "Bangladesh Police Headquarters crime statistics, merged in the bangladesh-crime-viz project",
+    "rows_original": "1,581"
+  },
+  "kpi": {
+    "cases": "1.52M cases",
+    "murder_share": "1.7%",
+    "police_units": "17"
+  },
+  "trend": {
+    "title": "Cases per month",
+    "type": "line",
+    "caption": "Latest 18,650 cases (Sep 2026), +20.9% on a year earlier. Peak 20,955 cases in May 2019.",
+    "note": "",
+    "facts": {
+      "first": "17,484 cases",
+      "first_period": "Jan 2019",
+      "last": "18,650 cases",
+      "last_period": "Sep 2026",
+      "change_pct": "+6.7%",
+      "peak": "20,955 cases",
+      "peak_period": "May 2019",
+      "low": "8,833 cases",
+      "low_period": "Aug 2024",
+      "mean": "16,302 cases",
+      "periods": "93",
+      "yoy_pct": "+20.9%",
+      "year_ago": "15,431 cases"
+    }
+  },
+  "units": {
+    "title": "Police units with the most cases",
+    "type": "top_n",
+    "caption": "Highest: Dhaka Range (240,922 cases, 15.9% of the total). Lowest: Railway Range (5,433 cases).",
+    "note": "Showing the top 10 of 17.",
+    "facts": {
+      "top": "Dhaka Range",
+      "top_value": "240,922 cases",
+      "bottom": "Railway Range",
+      "bottom_value": "5,433 cases",
+      "groups": "10",
+      "second": "Chittagong Range",
+      "second_value": "228,127 cases",
+      "top_vs_bottom": "44.3",
+      "total": "1.52M cases",
+      "top_share": "15.9%",
+      "top3_share": "43.1%"
+    }
+  },
+  "mix": {
+    "title": "Crime mix by year",
+    "type": "stacked_bar",
+    "caption": "Largest part overall: Other Cases (38.9%). In 2026: Other Cases, 40.9%.",
+    "note": "",
+    "facts": {
+      "largest_part": "Other Cases",
+      "parts": "8",
+      "largest_share": "38.9%",
+      "latest_period": "2026",
+      "latest_largest_part": "Other Cases",
+      "latest_largest_share": "40.9%"
+    }
+  },
+  "grid": {
+    "title": "Cases by unit and crime type",
+    "type": "heatmap",
+    "caption": "Highest: Dhaka Range, Other Cases (98,366). Lowest: GMP, Riot (0).",
+    "note": "",
+    "facts": {
+      "max_x": "Other Cases",
+      "max_y": "Dhaka Range",
+      "max_value": "98,366",
+      "min_x": "Riot",
+      "min_y": "GMP",
+      "min_value": "0"
+    }
+  },
+  "season": {
+    "title": "Cases by month and year",
+    "type": "calendar",
+    "caption": "On average Mar is highest (17,193 cases) and Dec lowest (14,772 cases). Highest single month: May 2019 (20,955 cases).",
+    "note": "",
+    "facts": {
+      "peak_month": "Mar",
+      "peak_month_value": "17,193 cases",
+      "low_month": "Dec",
+      "low_month_value": "14,772 cases",
+      "peak_cell": "May 2019",
+      "peak_cell_value": "20,955 cases"
+    }
+  }
+}

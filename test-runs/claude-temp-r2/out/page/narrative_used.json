@@ -1,0 +1,32 @@
+{
+  "headline": "{warmest.top} is the warmest of {kpi.cities} cities, {coldest.bottom} the coldest",
+  "standfirst": "Hourly temperatures from {kpi.cities} cities in the United States, Canada and Israel, {data.first} to {data.last}. Across all of them the average was {kpi.avg}, and single hours ranged from {kpi.low} to {kpi.high}.",
+  "sections": [
+    {
+      "chart": "warmest",
+      "heading": "The warm end is the US South and Israel",
+      "text": "{warmest.top} averaged {warmest.top_value} over the five years, ahead of {warmest.second} at {warmest.second_value}.\n\nHalf of the ten warmest cities are in Israel. The other half are in Florida, Texas and Arizona."
+    },
+    {
+      "chart": "coldest",
+      "heading": "The cold end is Canada and the northern US",
+      "text": "{coldest.bottom} was the coldest city, averaging {coldest.bottom_value}, with Minneapolis close behind.\n\nAll three Canadian cities are among the ten coldest. The rest are northern US cities, plus mile-high Denver."
+    },
+    {
+      "chart": "calendar",
+      "heading": "July is the warmest month, January the coldest",
+      "text": "Averaged over all cities, {calendar.peak_month} comes to {calendar.peak_month_value} and {calendar.low_month} to {calendar.low_month_value}. The warmest single month in the five years was {calendar.peak_cell}, at {calendar.peak_cell_value}.\n\nEach calendar month appears exactly five times in this period, so no month has more years behind its average than another."
+    },
+    {
+      "chart": "seasons",
+      "heading": "Summer readings vary least, winter readings most",
+      "text": "Half of all summer hours were warmer than {seasons.highest_median}, and half of all winter hours were colder than {seasons.lowest_median}.\n\nThe middle half of summer readings sits in the narrowest band of the four seasons; winter's is the widest. Seasons follow the northern hemisphere, where all {kpi.cities} cities lie."
+    },
+    {
+      "chart": "distribution",
+      "heading": "Most hours are mild, and the extremes are mostly cold",
+      "text": "The median hour was {distribution.median}, and half of all readings fell between {distribution.q1} and {distribution.q3}.\n\n{distribution.outliers} readings lie far outside that range. Nearly all of them are cold hours, mostly in winter, led by Minneapolis and Montreal; only a few are heat in Phoenix, Eilat and Las Vegas. The hottest hour was in Phoenix in June 2016 ({kpi.high}), the coldest in Minneapolis in January 2015 ({kpi.low})."
+    }
+  ],
+  "closing": "About the data: temperatures were recorded in Kelvin and are shown here in °C, and times are UTC. Ten cities stop reporting in late October 2017, so the period ends with September 2017, the last full month in which every city reports. A small number of missing hours were left out, not filled in. Charts that combine cities give each city equal weight. A few extreme readings look doubtful, such as Vancouver's coldest hour and identical highs in Tel Aviv and Haifa at the same hour, but every reading is kept as recorded."
+}

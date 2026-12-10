@@ -1,0 +1,745 @@
+Month,Crime Category,Total Count,value before shares,period
+2019-01-01,Other,468.0,468.0,Jan 2019
+2019-01-01,Burglary,174.0,174.0,Jan 2019
+2019-01-01,Theft,494.0,494.0,Jan 2019
+2019-01-01,Murder,351.0,351.0,Jan 2019
+2019-01-01,Other Cases,5428.0,5428.0,Jan 2019
+2019-01-01,Recovery Cases - Narcotics,9069.0,9069.0,Jan 2019
+2019-01-01,Recovery Cases - Smuggling,361.0,361.0,Jan 2019
+2019-01-01,Woman & Child Repression,1139.0,1139.0,Jan 2019
+2019-02-01,Other,403.0,403.0,Feb 2019
+2019-02-01,Recovery Cases - Narcotics,10003.0,10003.0,Feb 2019
+2019-02-01,Recovery Cases - Smuggling,355.0,355.0,Feb 2019
+2019-02-01,Burglary,165.0,165.0,Feb 2019
+2019-02-01,Theft,493.0,493.0,Feb 2019
+2019-02-01,Other Cases,4764.0,4764.0,Feb 2019
+2019-02-01,Woman & Child Repression,1217.0,1217.0,Feb 2019
+2019-02-01,Murder,262.0,262.0,Feb 2019
+2019-03-01,Recovery Cases - Narcotics,9160.0,9160.0,Mar 2019
+2019-03-01,Recovery Cases - Smuggling,317.0,317.0,Mar 2019
+2019-03-01,Burglary,173.0,173.0,Mar 2019
+2019-03-01,Other Cases,5313.0,5313.0,Mar 2019
+2019-03-01,Other,425.0,425.0,Mar 2019
+2019-03-01,Theft,513.0,513.0,Mar 2019
+2019-03-01,Murder,290.0,290.0,Mar 2019
+2019-03-01,Woman & Child Repression,1366.0,1366.0,Mar 2019
+2019-04-01,Other,469.0,469.0,Apr 2019
+2019-04-01,Recovery Cases - Narcotics,10029.0,10029.0,Apr 2019
+2019-04-01,Theft,514.0,514.0,Apr 2019
+2019-04-01,Recovery Cases - Smuggling,321.0,321.0,Apr 2019
+2019-04-01,Burglary,171.0,171.0,Apr 2019
+2019-04-01,Other Cases,6341.0,6341.0,Apr 2019
+2019-04-01,Woman & Child Repression,1971.0,1971.0,Apr 2019
+2019-04-01,Murder,319.0,319.0,Apr 2019
+2019-05-01,Burglary,182.0,182.0,May 2019
+2019-05-01,Other Cases,7492.0,7492.0,May 2019
+2019-05-01,Recovery Cases - Smuggling,333.0,333.0,May 2019
+2019-05-01,Theft,579.0,579.0,May 2019
+2019-05-01,Woman & Child Repression,2041.0,2041.0,May 2019
+2019-05-01,Other,517.0,517.0,May 2019
+2019-05-01,Recovery Cases - Narcotics,9491.0,9491.0,May 2019
+2019-05-01,Murder,320.0,320.0,May 2019
+2019-06-01,Recovery Cases - Narcotics,7949.0,7949.0,Jun 2019
+2019-06-01,Murder,371.0,371.0,Jun 2019
+2019-06-01,Theft,547.0,547.0,Jun 2019
+2019-06-01,Other,450.0,450.0,Jun 2019
+2019-06-01,Other Cases,6649.0,6649.0,Jun 2019
+2019-06-01,Burglary,192.0,192.0,Jun 2019
+2019-06-01,Recovery Cases - Smuggling,322.0,322.0,Jun 2019
+2019-06-01,Woman & Child Repression,2100.0,2100.0,Jun 2019
+2019-07-01,Murder,332.0,332.0,Jul 2019
+2019-07-01,Theft,611.0,611.0,Jul 2019
+2019-07-01,Recovery Cases - Smuggling,335.0,335.0,Jul 2019
+2019-07-01,Other Cases,5745.0,5745.0,Jul 2019
+2019-07-01,Burglary,241.0,241.0,Jul 2019
+2019-07-01,Other,469.0,469.0,Jul 2019
+2019-07-01,Recovery Cases - Narcotics,10170.0,10170.0,Jul 2019
+2019-07-01,Woman & Child Repression,2083.0,2083.0,Jul 2019
+2019-08-01,Burglary,226.0,226.0,Aug 2019
+2019-08-01,Woman & Child Repression,1937.0,1937.0,Aug 2019
+2019-08-01,Recovery Cases - Smuggling,298.0,298.0,Aug 2019
+2019-08-01,Recovery Cases - Narcotics,9156.0,9156.0,Aug 2019
+2019-08-01,Murder,344.0,344.0,Aug 2019
+2019-08-01,Theft,570.0,570.0,Aug 2019
+2019-08-01,Other Cases,6077.0,6077.0,Aug 2019
+2019-08-01,Other,538.0,538.0,Aug 2019
+2019-09-01,Burglary,258.0,258.0,Sep 2019
+2019-09-01,Murder,268.0,268.0,Sep 2019
+2019-09-01,Theft,712.0,712.0,Sep 2019
+2019-09-01,Woman & Child Repression,2276.0,2276.0,Sep 2019
+2019-09-01,Other Cases,5943.0,5943.0,Sep 2019
+2019-09-01,Other,548.0,548.0,Sep 2019
+2019-09-01,Recovery Cases - Smuggling,360.0,360.0,Sep 2019
+2019-09-01,Recovery Cases - Narcotics,10198.0,10198.0,Sep 2019
+2019-10-01,Other Cases,5567.0,5567.0,Oct 2019
+2019-10-01,Other,542.0,542.0,Oct 2019
+2019-10-01,Murder,288.0,288.0,Oct 2019
+2019-10-01,Recovery Cases - Narcotics,8888.0,8888.0,Oct 2019
+2019-10-01,Burglary,241.0,241.0,Oct 2019
+2019-10-01,Theft,686.0,686.0,Oct 2019
+2019-10-01,Recovery Cases - Smuggling,397.0,397.0,Oct 2019
+2019-10-01,Woman & Child Repression,2101.0,2101.0,Oct 2019
+2019-11-01,Other Cases,5477.0,5477.0,Nov 2019
+2019-11-01,Recovery Cases - Narcotics,8670.0,8670.0,Nov 2019
+2019-11-01,Burglary,197.0,197.0,Nov 2019
+2019-11-01,Woman & Child Repression,1923.0,1923.0,Nov 2019
+2019-11-01,Recovery Cases - Smuggling,360.0,360.0,Nov 2019
+2019-11-01,Other,462.0,462.0,Nov 2019
+2019-11-01,Murder,258.0,258.0,Nov 2019
+2019-11-01,Theft,599.0,599.0,Nov 2019
+2019-12-01,Burglary,219.0,219.0,Dec 2019
+2019-12-01,Woman & Child Repression,1610.0,1610.0,Dec 2019
+2019-12-01,Other Cases,5140.0,5140.0,Dec 2019
+2019-12-01,Recovery Cases - Narcotics,8409.0,8409.0,Dec 2019
+2019-12-01,Murder,250.0,250.0,Dec 2019
+2019-12-01,Other,415.0,415.0,Dec 2019
+2019-12-01,Recovery Cases - Smuggling,355.0,355.0,Dec 2019
+2019-12-01,Theft,562.0,562.0,Dec 2019
+2020-01-01,Theft,681.0,681.0,Jan 2020
+2020-01-01,Woman & Child Repression,1624.0,1624.0,Jan 2020
+2020-01-01,Recovery Cases - Narcotics,9153.0,9153.0,Jan 2020
+2020-01-01,Burglary,238.0,238.0,Jan 2020
+2020-01-01,Other,433.0,433.0,Jan 2020
+2020-01-01,Recovery Cases - Smuggling,360.0,360.0,Jan 2020
+2020-01-01,Other Cases,5244.0,5244.0,Jan 2020
+2020-01-01,Murder,273.0,273.0,Jan 2020
+2020-02-01,Burglary,218.0,218.0,Feb 2020
+2020-02-01,Murder,257.0,257.0,Feb 2020
+2020-02-01,Woman & Child Repression,1740.0,1740.0,Feb 2020
+2020-02-01,Other,431.0,431.0,Feb 2020
+2020-02-01,Theft,571.0,571.0,Feb 2020
+2020-02-01,Recovery Cases - Smuggling,324.0,324.0,Feb 2020
+2020-02-01,Other Cases,5400.0,5400.0,Feb 2020
+2020-02-01,Recovery Cases - Narcotics,8531.0,8531.0,Feb 2020
+2020-03-01,Murder,279.0,279.0,Mar 2020
+2020-03-01,Other,424.0,424.0,Mar 2020
+2020-03-01,Woman & Child Repression,1803.0,1803.0,Mar 2020
+2020-03-01,Burglary,195.0,195.0,Mar 2020
+2020-03-01,Theft,560.0,560.0,Mar 2020
+2020-03-01,Recovery Cases - Narcotics,7623.0,7623.0,Mar 2020
+2020-03-01,Recovery Cases - Smuggling,271.0,271.0,Mar 2020
+2020-03-01,Other Cases,5995.0,5995.0,Mar 2020
+2020-04-01,Burglary,93.0,93.0,Apr 2020
+2020-04-01,Woman & Child Repression,925.0,925.0,Apr 2020
+2020-04-01,Theft,293.0,293.0,Apr 2020
+2020-04-01,Recovery Cases - Narcotics,1639.0,1639.0,Apr 2020
+2020-04-01,Murder,273.0,273.0,Apr 2020
+2020-04-01,Other Cases,5572.0,5572.0,Apr 2020
+2020-04-01,Recovery Cases - Smuggling,83.0,83.0,Apr 2020
+2020-04-01,Other,220.0,220.0,Apr 2020
+2020-05-01,Burglary,136.0,136.0,May 2020
+2020-05-01,Other,301.0,301.0,May 2020
+2020-05-01,Recovery Cases - Narcotics,2461.0,2461.0,May 2020
+2020-05-01,Murder,361.0,361.0,May 2020
+2020-05-01,Theft,397.0,397.0,May 2020
+2020-05-01,Woman & Child Repression,1168.0,1168.0,May 2020
+2020-05-01,Recovery Cases - Smuggling,104.0,104.0,May 2020
+2020-05-01,Other Cases,6585.0,6585.0,May 2020
+2020-06-01,Recovery Cases - Narcotics,4145.0,4145.0,Jun 2020
+2020-06-01,Woman & Child Repression,1739.0,1739.0,Jun 2020
+2020-06-01,Recovery Cases - Smuggling,155.0,155.0,Jun 2020
+2020-06-01,Burglary,184.0,184.0,Jun 2020
+2020-06-01,Other,408.0,408.0,Jun 2020
+2020-06-01,Theft,506.0,506.0,Jun 2020
+2020-06-01,Murder,303.0,303.0,Jun 2020
+2020-06-01,Other Cases,5752.0,5752.0,Jun 2020
+2020-07-01,Other Cases,5717.0,5717.0,Jul 2020
+2020-07-01,Other,525.0,525.0,Jul 2020
+2020-07-01,Recovery Cases - Smuggling,239.0,239.0,Jul 2020
+2020-07-01,Recovery Cases - Narcotics,8077.0,8077.0,Jul 2020
+2020-07-01,Woman & Child Repression,1912.0,1912.0,Jul 2020
+2020-07-01,Theft,779.0,779.0,Jul 2020
+2020-07-01,Murder,358.0,358.0,Jul 2020
+2020-07-01,Burglary,216.0,216.0,Jul 2020
+2020-08-01,Other,378.0,378.0,Aug 2020
+2020-08-01,Theft,584.0,584.0,Aug 2020
+2020-08-01,Recovery Cases - Narcotics,5575.0,5575.0,Aug 2020
+2020-08-01,Woman & Child Repression,2313.0,2313.0,Aug 2020
+2020-08-01,Recovery Cases - Smuggling,246.0,246.0,Aug 2020
+2020-08-01,Other Cases,6489.0,6489.0,Aug 2020
+2020-08-01,Murder,322.0,322.0,Aug 2020
+2020-08-01,Burglary,258.0,258.0,Aug 2020
+2020-09-01,Woman & Child Repression,2339.0,2339.0,Sep 2020
+2020-09-01,Other Cases,5993.0,5993.0,Sep 2020
+2020-09-01,Theft,752.0,752.0,Sep 2020
+2020-09-01,Recovery Cases - Narcotics,6354.0,6354.0,Sep 2020
+2020-09-01,Burglary,264.0,264.0,Sep 2020
+2020-09-01,Recovery Cases - Smuggling,231.0,231.0,Sep 2020
+2020-09-01,Other,438.0,438.0,Sep 2020
+2020-09-01,Murder,279.0,279.0,Sep 2020
+2020-10-01,Burglary,262.0,262.0,Oct 2020
+2020-10-01,Theft,745.0,745.0,Oct 2020
+2020-10-01,Murder,304.0,304.0,Oct 2020
+2020-10-01,Recovery Cases - Narcotics,6485.0,6485.0,Oct 2020
+2020-10-01,Other Cases,6197.0,6197.0,Oct 2020
+2020-10-01,Recovery Cases - Smuggling,308.0,308.0,Oct 2020
+2020-10-01,Woman & Child Repression,2982.0,2982.0,Oct 2020
+2020-10-01,Other,530.0,530.0,Oct 2020
+2020-11-01,Burglary,239.0,239.0,Nov 2020
+2020-11-01,Woman & Child Repression,2202.0,2202.0,Nov 2020
+2020-11-01,Recovery Cases - Narcotics,6787.0,6787.0,Nov 2020
+2020-11-01,Murder,271.0,271.0,Nov 2020
+2020-11-01,Other,438.0,438.0,Nov 2020
+2020-11-01,Theft,675.0,675.0,Nov 2020
+2020-11-01,Other Cases,6383.0,6383.0,Nov 2020
+2020-11-01,Recovery Cases - Smuggling,224.0,224.0,Nov 2020
+2020-12-01,Burglary,230.0,230.0,Dec 2020
+2020-12-01,Other Cases,5769.0,5769.0,Dec 2020
+2020-12-01,Recovery Cases - Smuggling,222.0,222.0,Dec 2020
+2020-12-01,Woman & Child Repression,1770.0,1770.0,Dec 2020
+2020-12-01,Theft,657.0,657.0,Dec 2020
+2020-12-01,Other,409.0,409.0,Dec 2020
+2020-12-01,Murder,259.0,259.0,Dec 2020
+2020-12-01,Recovery Cases - Narcotics,6509.0,6509.0,Dec 2020
+2021-01-01,Other Cases,5945.0,5945.0,Jan 2021
+2021-01-01,Other,455.0,455.0,Jan 2021
+2021-01-01,Burglary,232.0,232.0,Jan 2021
+2021-01-01,Woman & Child Repression,1641.0,1641.0,Jan 2021
+2021-01-01,Theft,694.0,694.0,Jan 2021
+2021-01-01,Recovery Cases - Narcotics,6639.0,6639.0,Jan 2021
+2021-01-01,Murder,257.0,257.0,Jan 2021
+2021-01-01,Recovery Cases - Smuggling,238.0,238.0,Jan 2021
+2021-02-01,Recovery Cases - Narcotics,6422.0,6422.0,Feb 2021
+2021-02-01,Murder,249.0,249.0,Feb 2021
+2021-02-01,Burglary,217.0,217.0,Feb 2021
+2021-02-01,Theft,685.0,685.0,Feb 2021
+2021-02-01,Other,451.0,451.0,Feb 2021
+2021-02-01,Recovery Cases - Smuggling,197.0,197.0,Feb 2021
+2021-02-01,Other Cases,5727.0,5727.0,Feb 2021
+2021-02-01,Woman & Child Repression,1597.0,1597.0,Feb 2021
+2021-03-01,Recovery Cases - Narcotics,7636.0,7636.0,Mar 2021
+2021-03-01,Woman & Child Repression,2000.0,2000.0,Mar 2021
+2021-03-01,Other Cases,6439.0,6439.0,Mar 2021
+2021-03-01,Murder,295.0,295.0,Mar 2021
+2021-03-01,Other,517.0,517.0,Mar 2021
+2021-03-01,Theft,722.0,722.0,Mar 2021
+2021-03-01,Burglary,225.0,225.0,Mar 2021
+2021-03-01,Recovery Cases - Smuggling,218.0,218.0,Mar 2021
+2021-04-01,Recovery Cases - Narcotics,5397.0,5397.0,Apr 2021
+2021-04-01,Other,440.0,440.0,Apr 2021
+2021-04-01,Murder,302.0,302.0,Apr 2021
+2021-04-01,Burglary,176.0,176.0,Apr 2021
+2021-04-01,Theft,621.0,621.0,Apr 2021
+2021-04-01,Other Cases,7345.0,7345.0,Apr 2021
+2021-04-01,Woman & Child Repression,1855.0,1855.0,Apr 2021
+2021-04-01,Recovery Cases - Smuggling,166.0,166.0,Apr 2021
+2021-05-01,Burglary,203.0,203.0,May 2021
+2021-05-01,Recovery Cases - Narcotics,6033.0,6033.0,May 2021
+2021-05-01,Other Cases,7492.0,7492.0,May 2021
+2021-05-01,Theft,662.0,662.0,May 2021
+2021-05-01,Murder,295.0,295.0,May 2021
+2021-05-01,Other,483.0,483.0,May 2021
+2021-05-01,Woman & Child Repression,1849.0,1849.0,May 2021
+2021-05-01,Recovery Cases - Smuggling,155.0,155.0,May 2021
+2021-06-01,Burglary,217.0,217.0,Jun 2021
+2021-06-01,Recovery Cases - Narcotics,6967.0,6967.0,Jun 2021
+2021-06-01,Woman & Child Repression,2268.0,2268.0,Jun 2021
+2021-06-01,Recovery Cases - Smuggling,200.0,200.0,Jun 2021
+2021-06-01,Murder,267.0,267.0,Jun 2021
+2021-06-01,Theft,738.0,738.0,Jun 2021
+2021-06-01,Other Cases,6394.0,6394.0,Jun 2021
+2021-06-01,Other,495.0,495.0,Jun 2021
+2021-07-01,Other Cases,5901.0,5901.0,Jul 2021
+2021-07-01,Recovery Cases - Narcotics,5418.0,5418.0,Jul 2021
+2021-07-01,Theft,681.0,681.0,Jul 2021
+2021-07-01,Burglary,240.0,240.0,Jul 2021
+2021-07-01,Other,413.0,413.0,Jul 2021
+2021-07-01,Woman & Child Repression,1817.0,1817.0,Jul 2021
+2021-07-01,Murder,279.0,279.0,Jul 2021
+2021-07-01,Recovery Cases - Smuggling,176.0,176.0,Jul 2021
+2021-08-01,Recovery Cases - Smuggling,209.0,209.0,Aug 2021
+2021-08-01,Theft,805.0,805.0,Aug 2021
+2021-08-01,Burglary,296.0,296.0,Aug 2021
+2021-08-01,Other,457.0,457.0,Aug 2021
+2021-08-01,Woman & Child Repression,2079.0,2079.0,Aug 2021
+2021-08-01,Recovery Cases - Narcotics,8048.0,8048.0,Aug 2021
+2021-08-01,Murder,278.0,278.0,Aug 2021
+2021-08-01,Other Cases,5724.0,5724.0,Aug 2021
+2021-09-01,Burglary,235.0,235.0,Sep 2021
+2021-09-01,Murder,267.0,267.0,Sep 2021
+2021-09-01,Theft,830.0,830.0,Sep 2021
+2021-09-01,Other Cases,5725.0,5725.0,Sep 2021
+2021-09-01,Woman & Child Repression,2135.0,2135.0,Sep 2021
+2021-09-01,Recovery Cases - Smuggling,198.0,198.0,Sep 2021
+2021-09-01,Recovery Cases - Narcotics,7487.0,7487.0,Sep 2021
+2021-09-01,Other,439.0,439.0,Sep 2021
+2021-10-01,Burglary,228.0,228.0,Oct 2021
+2021-10-01,Other Cases,5800.0,5800.0,Oct 2021
+2021-10-01,Recovery Cases - Narcotics,6687.0,6687.0,Oct 2021
+2021-10-01,Murder,243.0,243.0,Oct 2021
+2021-10-01,Other,430.0,430.0,Oct 2021
+2021-10-01,Recovery Cases - Smuggling,175.0,175.0,Oct 2021
+2021-10-01,Theft,741.0,741.0,Oct 2021
+2021-10-01,Woman & Child Repression,1966.0,1966.0,Oct 2021
+2021-11-01,Recovery Cases - Narcotics,6904.0,6904.0,Nov 2021
+2021-11-01,Woman & Child Repression,1503.0,1503.0,Nov 2021
+2021-11-01,Recovery Cases - Smuggling,159.0,159.0,Nov 2021
+2021-11-01,Burglary,184.0,184.0,Nov 2021
+2021-11-01,Murder,251.0,251.0,Nov 2021
+2021-11-01,Other Cases,5466.0,5466.0,Nov 2021
+2021-11-01,Theft,632.0,632.0,Nov 2021
+2021-11-01,Other,571.0,571.0,Nov 2021
+2021-12-01,Recovery Cases - Narcotics,6037.0,6037.0,Dec 2021
+2021-12-01,Burglary,192.0,192.0,Dec 2021
+2021-12-01,Other,450.0,450.0,Dec 2021
+2021-12-01,Murder,231.0,231.0,Dec 2021
+2021-12-01,Woman & Child Repression,1426.0,1426.0,Dec 2021
+2021-12-01,Recovery Cases - Smuggling,182.0,182.0,Dec 2021
+2021-12-01,Other Cases,5510.0,5510.0,Dec 2021
+2021-12-01,Theft,687.0,687.0,Dec 2021
+2022-01-01,Other Cases,5675.0,5675.0,Jan 2022
+2022-01-01,Other,484.0,484.0,Jan 2022
+2022-01-01,Recovery Cases - Smuggling,181.0,181.0,Jan 2022
+2022-01-01,Burglary,213.0,213.0,Jan 2022
+2022-01-01,Murder,264.0,264.0,Jan 2022
+2022-01-01,Recovery Cases - Narcotics,7048.0,7048.0,Jan 2022
+2022-01-01,Theft,729.0,729.0,Jan 2022
+2022-01-01,Woman & Child Repression,1433.0,1433.0,Jan 2022
+2022-02-01,Recovery Cases - Smuggling,189.0,189.0,Feb 2022
+2022-02-01,Burglary,206.0,206.0,Feb 2022
+2022-02-01,Other Cases,5340.0,5340.0,Feb 2022
+2022-02-01,Other,451.0,451.0,Feb 2022
+2022-02-01,Woman & Child Repression,1454.0,1454.0,Feb 2022
+2022-02-01,Theft,719.0,719.0,Feb 2022
+2022-02-01,Recovery Cases - Narcotics,7309.0,7309.0,Feb 2022
+2022-02-01,Murder,234.0,234.0,Feb 2022
+2022-03-01,Burglary,223.0,223.0,Mar 2022
+2022-03-01,Recovery Cases - Smuggling,194.0,194.0,Mar 2022
+2022-03-01,Theft,888.0,888.0,Mar 2022
+2022-03-01,Murder,247.0,247.0,Mar 2022
+2022-03-01,Recovery Cases - Narcotics,7430.0,7430.0,Mar 2022
+2022-03-01,Other,487.0,487.0,Mar 2022
+2022-03-01,Other Cases,6399.0,6399.0,Mar 2022
+2022-03-01,Woman & Child Repression,1976.0,1976.0,Mar 2022
+2022-04-01,Theft,887.0,887.0,Apr 2022
+2022-04-01,Other,524.0,524.0,Apr 2022
+2022-04-01,Recovery Cases - Smuggling,211.0,211.0,Apr 2022
+2022-04-01,Woman & Child Repression,1876.0,1876.0,Apr 2022
+2022-04-01,Murder,269.0,269.0,Apr 2022
+2022-04-01,Burglary,228.0,228.0,Apr 2022
+2022-04-01,Other Cases,7578.0,7578.0,Apr 2022
+2022-04-01,Recovery Cases - Narcotics,6714.0,6714.0,Apr 2022
+2022-05-01,Theft,689.0,689.0,May 2022
+2022-05-01,Other,445.0,445.0,May 2022
+2022-05-01,Burglary,226.0,226.0,May 2022
+2022-05-01,Other Cases,7114.0,7114.0,May 2022
+2022-05-01,Murder,276.0,276.0,May 2022
+2022-05-01,Recovery Cases - Narcotics,6876.0,6876.0,May 2022
+2022-05-01,Woman & Child Repression,2001.0,2001.0,May 2022
+2022-05-01,Recovery Cases - Smuggling,161.0,161.0,May 2022
+2022-06-01,Murder,249.0,249.0,Jun 2022
+2022-06-01,Other,465.0,465.0,Jun 2022
+2022-06-01,Other Cases,6487.0,6487.0,Jun 2022
+2022-06-01,Woman & Child Repression,2039.0,2039.0,Jun 2022
+2022-06-01,Burglary,227.0,227.0,Jun 2022
+2022-06-01,Recovery Cases - Narcotics,6867.0,6867.0,Jun 2022
+2022-06-01,Recovery Cases - Smuggling,186.0,186.0,Jun 2022
+2022-06-01,Theft,842.0,842.0,Jun 2022
+2022-07-01,Burglary,258.0,258.0,Jul 2022
+2022-07-01,Recovery Cases - Smuggling,182.0,182.0,Jul 2022
+2022-07-01,Recovery Cases - Narcotics,6421.0,6421.0,Jul 2022
+2022-07-01,Woman & Child Repression,1962.0,1962.0,Jul 2022
+2022-07-01,Murder,306.0,306.0,Jul 2022
+2022-07-01,Other,431.0,431.0,Jul 2022
+2022-07-01,Theft,743.0,743.0,Jul 2022
+2022-07-01,Other Cases,6834.0,6834.0,Jul 2022
+2022-08-01,Other Cases,6822.0,6822.0,Aug 2022
+2022-08-01,Woman & Child Repression,2215.0,2215.0,Aug 2022
+2022-08-01,Recovery Cases - Narcotics,7298.0,7298.0,Aug 2022
+2022-08-01,Recovery Cases - Smuggling,201.0,201.0,Aug 2022
+2022-08-01,Theft,910.0,910.0,Aug 2022
+2022-08-01,Other,479.0,479.0,Aug 2022
+2022-08-01,Burglary,294.0,294.0,Aug 2022
+2022-08-01,Murder,266.0,266.0,Aug 2022
+2022-09-01,Other,481.0,481.0,Sep 2022
+2022-09-01,Woman & Child Repression,2080.0,2080.0,Sep 2022
+2022-09-01,Recovery Cases - Narcotics,6883.0,6883.0,Sep 2022
+2022-09-01,Other Cases,6132.0,6132.0,Sep 2022
+2022-09-01,Burglary,257.0,257.0,Sep 2022
+2022-09-01,Theft,926.0,926.0,Sep 2022
+2022-09-01,Murder,283.0,283.0,Sep 2022
+2022-09-01,Recovery Cases - Smuggling,228.0,228.0,Sep 2022
+2022-10-01,Murder,277.0,277.0,Oct 2022
+2022-10-01,Other Cases,6414.0,6414.0,Oct 2022
+2022-10-01,Burglary,252.0,252.0,Oct 2022
+2022-10-01,Recovery Cases - Narcotics,6640.0,6640.0,Oct 2022
+2022-10-01,Theft,784.0,784.0,Oct 2022
+2022-10-01,Recovery Cases - Smuggling,196.0,196.0,Oct 2022
+2022-10-01,Woman & Child Repression,1942.0,1942.0,Oct 2022
+2022-10-01,Other,503.0,503.0,Oct 2022
+2022-11-01,Other Cases,6082.0,6082.0,Nov 2022
+2022-11-01,Theft,771.0,771.0,Nov 2022
+2022-11-01,Other,512.0,512.0,Nov 2022
+2022-11-01,Woman & Child Repression,1586.0,1586.0,Nov 2022
+2022-11-01,Burglary,237.0,237.0,Nov 2022
+2022-11-01,Recovery Cases - Smuggling,188.0,188.0,Nov 2022
+2022-11-01,Murder,255.0,255.0,Nov 2022
+2022-11-01,Recovery Cases - Narcotics,6922.0,6922.0,Nov 2022
+2022-12-01,Burglary,189.0,189.0,Dec 2022
+2022-12-01,Other Cases,5357.0,5357.0,Dec 2022
+2022-12-01,Murder,200.0,200.0,Dec 2022
+2022-12-01,Recovery Cases - Smuggling,169.0,169.0,Dec 2022
+2022-12-01,Recovery Cases - Narcotics,6267.0,6267.0,Dec 2022
+2022-12-01,Theft,703.0,703.0,Dec 2022
+2022-12-01,Woman & Child Repression,1202.0,1202.0,Dec 2022
+2022-12-01,Other,480.0,480.0,Dec 2022
+2023-01-01,Recovery Cases - Narcotics,6968.0,6968.0,Jan 2023
+2023-01-01,Theft,784.0,784.0,Jan 2023
+2023-01-01,Woman & Child Repression,1265.0,1265.0,Jan 2023
+2023-01-01,Burglary,191.0,191.0,Jan 2023
+2023-01-01,Other,427.0,427.0,Jan 2023
+2023-01-01,Murder,214.0,214.0,Jan 2023
+2023-01-01,Other Cases,5534.0,5534.0,Jan 2023
+2023-01-01,Recovery Cases - Smuggling,224.0,224.0,Jan 2023
+2023-02-01,Recovery Cases - Narcotics,6379.0,6379.0,Feb 2023
+2023-02-01,Other Cases,5873.0,5873.0,Feb 2023
+2023-02-01,Murder,222.0,222.0,Feb 2023
+2023-02-01,Woman & Child Repression,1295.0,1295.0,Feb 2023
+2023-02-01,Burglary,168.0,168.0,Feb 2023
+2023-02-01,Recovery Cases - Smuggling,190.0,190.0,Feb 2023
+2023-02-01,Theft,725.0,725.0,Feb 2023
+2023-02-01,Other,453.0,453.0,Feb 2023
+2023-03-01,Recovery Cases - Narcotics,6976.0,6976.0,Mar 2023
+2023-03-01,Burglary,185.0,185.0,Mar 2023
+2023-03-01,Other Cases,6685.0,6685.0,Mar 2023
+2023-03-01,Theft,797.0,797.0,Mar 2023
+2023-03-01,Woman & Child Repression,1652.0,1652.0,Mar 2023
+2023-03-01,Murder,268.0,268.0,Mar 2023
+2023-03-01,Other,482.0,482.0,Mar 2023
+2023-03-01,Recovery Cases - Smuggling,217.0,217.0,Mar 2023
+2023-04-01,Theft,776.0,776.0,Apr 2023
+2023-04-01,Other,467.0,467.0,Apr 2023
+2023-04-01,Murder,296.0,296.0,Apr 2023
+2023-04-01,Woman & Child Repression,1448.0,1448.0,Apr 2023
+2023-04-01,Recovery Cases - Narcotics,5957.0,5957.0,Apr 2023
+2023-04-01,Burglary,183.0,183.0,Apr 2023
+2023-04-01,Recovery Cases - Smuggling,180.0,180.0,Apr 2023
+2023-04-01,Other Cases,7337.0,7337.0,Apr 2023
+2023-05-01,Murder,246.0,246.0,May 2023
+2023-05-01,Theft,807.0,807.0,May 2023
+2023-05-01,Recovery Cases - Narcotics,6827.0,6827.0,May 2023
+2023-05-01,Woman & Child Repression,1867.0,1867.0,May 2023
+2023-05-01,Recovery Cases - Smuggling,186.0,186.0,May 2023
+2023-05-01,Burglary,196.0,196.0,May 2023
+2023-05-01,Other,527.0,527.0,May 2023
+2023-05-01,Other Cases,7287.0,7287.0,May 2023
+2023-06-01,Recovery Cases - Narcotics,6095.0,6095.0,Jun 2023
+2023-06-01,Murder,272.0,272.0,Jun 2023
+2023-06-01,Burglary,193.0,193.0,Jun 2023
+2023-06-01,Other Cases,6744.0,6744.0,Jun 2023
+2023-06-01,Woman & Child Repression,1830.0,1830.0,Jun 2023
+2023-06-01,Recovery Cases - Smuggling,187.0,187.0,Jun 2023
+2023-06-01,Other,434.0,434.0,Jun 2023
+2023-06-01,Theft,831.0,831.0,Jun 2023
+2023-07-01,Recovery Cases - Narcotics,6863.0,6863.0,Jul 2023
+2023-07-01,Recovery Cases - Smuggling,192.0,192.0,Jul 2023
+2023-07-01,Woman & Child Repression,1794.0,1794.0,Jul 2023
+2023-07-01,Burglary,239.0,239.0,Jul 2023
+2023-07-01,Murder,296.0,296.0,Jul 2023
+2023-07-01,Other Cases,7066.0,7066.0,Jul 2023
+2023-07-01,Theft,802.0,802.0,Jul 2023
+2023-07-01,Other,486.0,486.0,Jul 2023
+2023-08-01,Burglary,269.0,269.0,Aug 2023
+2023-08-01,Recovery Cases - Smuggling,274.0,274.0,Aug 2023
+2023-08-01,Other Cases,6592.0,6592.0,Aug 2023
+2023-08-01,Murder,253.0,253.0,Aug 2023
+2023-08-01,Other,481.0,481.0,Aug 2023
+2023-08-01,Woman & Child Repression,1851.0,1851.0,Aug 2023
+2023-08-01,Recovery Cases - Narcotics,7090.0,7090.0,Aug 2023
+2023-08-01,Theft,889.0,889.0,Aug 2023
+2023-09-01,Other Cases,5970.0,5970.0,Sep 2023
+2023-09-01,Other,504.0,504.0,Sep 2023
+2023-09-01,Recovery Cases - Narcotics,6721.0,6721.0,Sep 2023
+2023-09-01,Burglary,230.0,230.0,Sep 2023
+2023-09-01,Murder,238.0,238.0,Sep 2023
+2023-09-01,Woman & Child Repression,1699.0,1699.0,Sep 2023
+2023-09-01,Theft,830.0,830.0,Sep 2023
+2023-09-01,Recovery Cases - Smuggling,307.0,307.0,Sep 2023
+2023-10-01,Other Cases,6300.0,6300.0,Oct 2023
+2023-10-01,Recovery Cases - Narcotics,5879.0,5879.0,Oct 2023
+2023-10-01,Murder,258.0,258.0,Oct 2023
+2023-10-01,Woman & Child Repression,1621.0,1621.0,Oct 2023
+2023-10-01,Burglary,224.0,224.0,Oct 2023
+2023-10-01,Theft,868.0,868.0,Oct 2023
+2023-10-01,Recovery Cases - Smuggling,224.0,224.0,Oct 2023
+2023-10-01,Other,615.0,615.0,Oct 2023
+2023-11-01,Woman & Child Repression,1426.0,1426.0,Nov 2023
+2023-11-01,Recovery Cases - Smuggling,177.0,177.0,Nov 2023
+2023-11-01,Other,657.0,657.0,Nov 2023
+2023-11-01,Burglary,205.0,205.0,Nov 2023
+2023-11-01,Recovery Cases - Narcotics,4704.0,4704.0,Nov 2023
+2023-11-01,Murder,227.0,227.0,Nov 2023
+2023-11-01,Theft,664.0,664.0,Nov 2023
+2023-11-01,Other Cases,5621.0,5621.0,Nov 2023
+2023-12-01,Woman & Child Repression,1193.0,1193.0,Dec 2023
+2023-12-01,Theft,702.0,702.0,Dec 2023
+2023-12-01,Other,454.0,454.0,Dec 2023
+2023-12-01,Recovery Cases - Narcotics,5944.0,5944.0,Dec 2023
+2023-12-01,Other Cases,5614.0,5614.0,Dec 2023
+2023-12-01,Murder,233.0,233.0,Dec 2023
+2023-12-01,Burglary,200.0,200.0,Dec 2023
+2023-12-01,Recovery Cases - Smuggling,143.0,143.0,Dec 2023
+2024-01-01,Other,494.0,494.0,Jan 2024
+2024-01-01,Recovery Cases - Narcotics,5592.0,5592.0,Jan 2024
+2024-01-01,Woman & Child Repression,1043.0,1043.0,Jan 2024
+2024-01-01,Recovery Cases - Smuggling,133.0,133.0,Jan 2024
+2024-01-01,Murder,231.0,231.0,Jan 2024
+2024-01-01,Theft,749.0,749.0,Jan 2024
+2024-01-01,Burglary,228.0,228.0,Jan 2024
+2024-01-01,Other Cases,5573.0,5573.0,Jan 2024
+2024-02-01,Other Cases,6132.0,6132.0,Feb 2024
+2024-02-01,Woman & Child Repression,1371.0,1371.0,Feb 2024
+2024-02-01,Burglary,220.0,220.0,Feb 2024
+2024-02-01,Recovery Cases - Smuggling,148.0,148.0,Feb 2024
+2024-02-01,Murder,240.0,240.0,Feb 2024
+2024-02-01,Recovery Cases - Narcotics,6076.0,6076.0,Feb 2024
+2024-02-01,Other,483.0,483.0,Feb 2024
+2024-02-01,Theft,820.0,820.0,Feb 2024
+2024-03-01,Murder,239.0,239.0,Mar 2024
+2024-03-01,Woman & Child Repression,1509.0,1509.0,Mar 2024
+2024-03-01,Other,525.0,525.0,Mar 2024
+2024-03-01,Recovery Cases - Narcotics,6289.0,6289.0,Mar 2024
+2024-03-01,Burglary,217.0,217.0,Mar 2024
+2024-03-01,Recovery Cases - Smuggling,192.0,192.0,Mar 2024
+2024-03-01,Other Cases,7444.0,7444.0,Mar 2024
+2024-03-01,Theft,865.0,865.0,Mar 2024
+2024-04-01,Theft,812.0,812.0,Apr 2024
+2024-04-01,Other Cases,7905.0,7905.0,Apr 2024
+2024-04-01,Woman & Child Repression,1623.0,1623.0,Apr 2024
+2024-04-01,Murder,296.0,296.0,Apr 2024
+2024-04-01,Other,517.0,517.0,Apr 2024
+2024-04-01,Burglary,220.0,220.0,Apr 2024
+2024-04-01,Recovery Cases - Smuggling,182.0,182.0,Apr 2024
+2024-04-01,Recovery Cases - Narcotics,5264.0,5264.0,Apr 2024
+2024-05-01,Other Cases,6945.0,6945.0,May 2024
+2024-05-01,Recovery Cases - Smuggling,181.0,181.0,May 2024
+2024-05-01,Theft,726.0,726.0,May 2024
+2024-05-01,Other,467.0,467.0,May 2024
+2024-05-01,Woman & Child Repression,1767.0,1767.0,May 2024
+2024-05-01,Burglary,219.0,219.0,May 2024
+2024-05-01,Recovery Cases - Narcotics,5447.0,5447.0,May 2024
+2024-05-01,Murder,259.0,259.0,May 2024
+2024-06-01,Recovery Cases - Narcotics,5017.0,5017.0,Jun 2024
+2024-06-01,Recovery Cases - Smuggling,178.0,178.0,Jun 2024
+2024-06-01,Murder,268.0,268.0,Jun 2024
+2024-06-01,Theft,745.0,745.0,Jun 2024
+2024-06-01,Woman & Child Repression,1689.0,1689.0,Jun 2024
+2024-06-01,Other Cases,7048.0,7048.0,Jun 2024
+2024-06-01,Other,408.0,408.0,Jun 2024
+2024-06-01,Burglary,251.0,251.0,Jun 2024
+2024-07-01,Other Cases,6165.0,6165.0,Jul 2024
+2024-07-01,Woman & Child Repression,1702.0,1702.0,Jul 2024
+2024-07-01,Burglary,219.0,219.0,Jul 2024
+2024-07-01,Recovery Cases - Narcotics,4852.0,4852.0,Jul 2024
+2024-07-01,Other,692.0,692.0,Jul 2024
+2024-07-01,Murder,334.0,334.0,Jul 2024
+2024-07-01,Recovery Cases - Smuggling,217.0,217.0,Jul 2024
+2024-07-01,Theft,785.0,785.0,Jul 2024
+2024-08-01,Other,406.0,406.0,Aug 2024
+2024-08-01,Burglary,132.0,132.0,Aug 2024
+2024-08-01,Murder,626.0,626.0,Aug 2024
+2024-08-01,Theft,381.0,381.0,Aug 2024
+2024-08-01,Recovery Cases - Smuggling,90.0,90.0,Aug 2024
+2024-08-01,Woman & Child Repression,1072.0,1072.0,Aug 2024
+2024-08-01,Other Cases,5160.0,5160.0,Aug 2024
+2024-08-01,Recovery Cases - Narcotics,966.0,966.0,Aug 2024
+2024-09-01,Recovery Cases - Smuggling,151.0,151.0,Sep 2024
+2024-09-01,Burglary,233.0,233.0,Sep 2024
+2024-09-01,Woman & Child Repression,1578.0,1578.0,Sep 2024
+2024-09-01,Murder,283.0,283.0,Sep 2024
+2024-09-01,Other,675.0,675.0,Sep 2024
+2024-09-01,Other Cases,6893.0,6893.0,Sep 2024
+2024-09-01,Theft,605.0,605.0,Sep 2024
+2024-09-01,Recovery Cases - Narcotics,1827.0,1827.0,Sep 2024
+2024-10-01,Theft,722.0,722.0,Oct 2024
+2024-10-01,Woman & Child Repression,1560.0,1560.0,Oct 2024
+2024-10-01,Other Cases,6318.0,6318.0,Oct 2024
+2024-10-01,Burglary,248.0,248.0,Oct 2024
+2024-10-01,Recovery Cases - Smuggling,237.0,237.0,Oct 2024
+2024-10-01,Other,659.0,659.0,Oct 2024
+2024-10-01,Murder,249.0,249.0,Oct 2024
+2024-10-01,Recovery Cases - Narcotics,3272.0,3272.0,Oct 2024
+2024-11-01,Woman & Child Repression,1452.0,1452.0,Nov 2024
+2024-11-01,Recovery Cases - Smuggling,194.0,194.0,Nov 2024
+2024-11-01,Other Cases,6432.0,6432.0,Nov 2024
+2024-11-01,Theft,716.0,716.0,Nov 2024
+2024-11-01,Murder,211.0,211.0,Nov 2024
+2024-11-01,Other,613.0,613.0,Nov 2024
+2024-11-01,Recovery Cases - Narcotics,3978.0,3978.0,Nov 2024
+2024-11-01,Burglary,231.0,231.0,Nov 2024
+2024-12-01,Other,590.0,590.0,Dec 2024
+2024-12-01,Murder,204.0,204.0,Dec 2024
+2024-12-01,Woman & Child Repression,1205.0,1205.0,Dec 2024
+2024-12-01,Theft,729.0,729.0,Dec 2024
+2024-12-01,Other Cases,6339.0,6339.0,Dec 2024
+2024-12-01,Recovery Cases - Narcotics,4137.0,4137.0,Dec 2024
+2024-12-01,Recovery Cases - Smuggling,181.0,181.0,Dec 2024
+2024-12-01,Burglary,237.0,237.0,Dec 2024
+2025-01-01,Other,648.0,648.0,Jan 2025
+2025-01-01,Murder,294.0,294.0,Jan 2025
+2025-01-01,Burglary,262.0,262.0,Jan 2025
+2025-01-01,Recovery Cases - Narcotics,4386.0,4386.0,Jan 2025
+2025-01-01,Recovery Cases - Smuggling,142.0,142.0,Jan 2025
+2025-01-01,Other Cases,6603.0,6603.0,Jan 2025
+2025-01-01,Theft,797.0,797.0,Jan 2025
+2025-01-01,Woman & Child Repression,1440.0,1440.0,Jan 2025
+2025-02-01,Recovery Cases - Narcotics,3632.0,3632.0,Feb 2025
+2025-02-01,Recovery Cases - Smuggling,143.0,143.0,Feb 2025
+2025-02-01,Woman & Child Repression,1430.0,1430.0,Feb 2025
+2025-02-01,Murder,300.0,300.0,Feb 2025
+2025-02-01,Other,573.0,573.0,Feb 2025
+2025-02-01,Other Cases,6058.0,6058.0,Feb 2025
+2025-02-01,Burglary,193.0,193.0,Feb 2025
+2025-02-01,Theft,673.0,673.0,Feb 2025
+2025-03-01,Recovery Cases - Narcotics,4075.0,4075.0,Mar 2025
+2025-03-01,Murder,316.0,316.0,Mar 2025
+2025-03-01,Recovery Cases - Smuggling,198.0,198.0,Mar 2025
+2025-03-01,Other Cases,7849.0,7849.0,Mar 2025
+2025-03-01,Theft,866.0,866.0,Mar 2025
+2025-03-01,Burglary,206.0,206.0,Mar 2025
+2025-03-01,Other,676.0,676.0,Mar 2025
+2025-03-01,Woman & Child Repression,2054.0,2054.0,Mar 2025
+2025-04-01,Recovery Cases - Smuggling,154.0,154.0,Apr 2025
+2025-04-01,Other,601.0,601.0,Apr 2025
+2025-04-01,Theft,715.0,715.0,Apr 2025
+2025-04-01,Recovery Cases - Narcotics,4392.0,4392.0,Apr 2025
+2025-04-01,Other Cases,7862.0,7862.0,Apr 2025
+2025-04-01,Woman & Child Repression,2089.0,2089.0,Apr 2025
+2025-04-01,Murder,336.0,336.0,Apr 2025
+2025-04-01,Burglary,219.0,219.0,Apr 2025
+2025-05-01,Recovery Cases - Smuggling,182.0,182.0,May 2025
+2025-05-01,Murder,341.0,341.0,May 2025
+2025-05-01,Theft,765.0,765.0,May 2025
+2025-05-01,Recovery Cases - Narcotics,4443.0,4443.0,May 2025
+2025-05-01,Woman & Child Repression,2087.0,2087.0,May 2025
+2025-05-01,Other,707.0,707.0,May 2025
+2025-05-01,Other Cases,7291.0,7291.0,May 2025
+2025-05-01,Burglary,229.0,229.0,May 2025
+2025-06-01,Burglary,244.0,244.0,Jun 2025
+2025-06-01,Recovery Cases - Narcotics,4098.0,4098.0,Jun 2025
+2025-06-01,Woman & Child Repression,1933.0,1933.0,Jun 2025
+2025-06-01,Murder,344.0,344.0,Jun 2025
+2025-06-01,Other Cases,7051.0,7051.0,Jun 2025
+2025-06-01,Other,628.0,628.0,Jun 2025
+2025-06-01,Recovery Cases - Smuggling,147.0,147.0,Jun 2025
+2025-06-01,Theft,722.0,722.0,Jun 2025
+2025-07-01,Recovery Cases - Narcotics,4658.0,4658.0,Jul 2025
+2025-07-01,Other,655.0,655.0,Jul 2025
+2025-07-01,Woman & Child Repression,2097.0,2097.0,Jul 2025
+2025-07-01,Other Cases,6333.0,6333.0,Jul 2025
+2025-07-01,Recovery Cases - Smuggling,143.0,143.0,Jul 2025
+2025-07-01,Murder,362.0,362.0,Jul 2025
+2025-07-01,Theft,849.0,849.0,Jul 2025
+2025-07-01,Burglary,292.0,292.0,Jul 2025
+2025-08-01,Other,627.0,627.0,Aug 2025
+2025-08-01,Recovery Cases - Smuggling,193.0,193.0,Aug 2025
+2025-08-01,Other Cases,6484.0,6484.0,Aug 2025
+2025-08-01,Woman & Child Repression,1904.0,1904.0,Aug 2025
+2025-08-01,Theft,956.0,956.0,Aug 2025
+2025-08-01,Burglary,311.0,311.0,Aug 2025
+2025-08-01,Murder,321.0,321.0,Aug 2025
+2025-08-01,Recovery Cases - Narcotics,4860.0,4860.0,Aug 2025
+2025-09-01,Murder,297.0,297.0,Sep 2025
+2025-09-01,Other,619.0,619.0,Sep 2025
+2025-09-01,Theft,888.0,888.0,Sep 2025
+2025-09-01,Recovery Cases - Narcotics,4585.0,4585.0,Sep 2025
+2025-09-01,Woman & Child Repression,1928.0,1928.0,Sep 2025
+2025-09-01,Recovery Cases - Smuggling,188.0,188.0,Sep 2025
+2025-09-01,Burglary,295.0,295.0,Sep 2025
+2025-09-01,Other Cases,6631.0,6631.0,Sep 2025
+2025-10-01,Murder,319.0,319.0,Oct 2025
+2025-10-01,Recovery Cases - Narcotics,4585.0,4585.0,Oct 2025
+2025-10-01,Recovery Cases - Smuggling,199.0,199.0,Oct 2025
+2025-10-01,Woman & Child Repression,1985.0,1985.0,Oct 2025
+2025-10-01,Theft,931.0,931.0,Oct 2025
+2025-10-01,Other Cases,7139.0,7139.0,Oct 2025
+2025-10-01,Burglary,301.0,301.0,Oct 2025
+2025-10-01,Other,711.0,711.0,Oct 2025
+2025-11-01,Recovery Cases - Smuggling,212.0,212.0,Nov 2025
+2025-11-01,Murder,279.0,279.0,Nov 2025
+2025-11-01,Burglary,267.0,267.0,Nov 2025
+2025-11-01,Woman & Child Repression,1744.0,1744.0,Nov 2025
+2025-11-01,Other,618.0,618.0,Nov 2025
+2025-11-01,Recovery Cases - Narcotics,3943.0,3943.0,Nov 2025
+2025-11-01,Theft,842.0,842.0,Nov 2025
+2025-11-01,Other Cases,6560.0,6560.0,Nov 2025
+2025-12-01,Woman & Child Repression,1248.0,1248.0,Dec 2025
+2025-12-01,Recovery Cases - Narcotics,4148.0,4148.0,Dec 2025
+2025-12-01,Murder,277.0,277.0,Dec 2025
+2025-12-01,Burglary,249.0,249.0,Dec 2025
+2025-12-01,Recovery Cases - Smuggling,188.0,188.0,Dec 2025
+2025-12-01,Other,568.0,568.0,Dec 2025
+2025-12-01,Other Cases,5886.0,5886.0,Dec 2025
+2025-12-01,Theft,668.0,668.0,Dec 2025
+2026-01-01,Recovery Cases - Smuggling,209.0,209.0,Jan 2026
+2026-01-01,Other Cases,5589.0,5589.0,Jan 2026
+2026-01-01,Theft,828.0,828.0,Jan 2026
+2026-01-01,Woman & Child Repression,1281.0,1281.0,Jan 2026
+2026-01-01,Murder,287.0,287.0,Jan 2026
+2026-01-01,Recovery Cases - Narcotics,4922.0,4922.0,Jan 2026
+2026-01-01,Burglary,236.0,236.0,Jan 2026
+2026-01-01,Other,706.0,706.0,Jan 2026
+2026-02-01,Recovery Cases - Narcotics,3359.0,3359.0,Feb 2026
+2026-02-01,Recovery Cases - Smuggling,107.0,107.0,Feb 2026
+2026-02-01,Woman & Child Repression,1181.0,1181.0,Feb 2026
+2026-02-01,Theft,634.0,634.0,Feb 2026
+2026-02-01,Murder,250.0,250.0,Feb 2026
+2026-02-01,Other,553.0,553.0,Feb 2026
+2026-02-01,Other Cases,5504.0,5504.0,Feb 2026
+2026-02-01,Burglary,187.0,187.0,Feb 2026
+2026-03-01,Woman & Child Repression,1485.0,1485.0,Mar 2026
+2026-03-01,Theft,856.0,856.0,Mar 2026
+2026-03-01,Recovery Cases - Narcotics,5062.0,5062.0,Mar 2026
+2026-03-01,Burglary,285.0,285.0,Mar 2026
+2026-03-01,Other Cases,7368.0,7368.0,Mar 2026
+2026-03-01,Other,589.0,589.0,Mar 2026
+2026-03-01,Recovery Cases - Smuggling,195.0,195.0,Mar 2026
+2026-03-01,Murder,317.0,317.0,Mar 2026
+2026-04-01,Recovery Cases - Smuggling,217.0,217.0,Apr 2026
+2026-04-01,Theft,806.0,806.0,Apr 2026
+2026-04-01,Other Cases,7291.0,7291.0,Apr 2026
+2026-04-01,Other,594.0,594.0,Apr 2026
+2026-04-01,Woman & Child Repression,2011.0,2011.0,Apr 2026
+2026-04-01,Burglary,267.0,267.0,Apr 2026
+2026-04-01,Recovery Cases - Narcotics,5706.0,5706.0,Apr 2026
+2026-04-01,Murder,288.0,288.0,Apr 2026
+2026-05-01,Murder,310.0,310.0,May 2026
+2026-05-01,Other,571.0,571.0,May 2026
+2026-05-01,Woman & Child Repression,1952.0,1952.0,May 2026
+2026-05-01,Burglary,260.0,260.0,May 2026
+2026-05-01,Theft,804.0,804.0,May 2026
+2026-05-01,Recovery Cases - Narcotics,7092.0,7092.0,May 2026
+2026-05-01,Other Cases,6951.0,6951.0,May 2026
+2026-05-01,Recovery Cases - Smuggling,209.0,209.0,May 2026
+2026-06-01,Other,532.0,532.0,Jun 2026
+2026-06-01,Woman & Child Repression,2200.0,2200.0,Jun 2026
+2026-06-01,Burglary,295.0,295.0,Jun 2026
+2026-06-01,Other Cases,7852.0,7852.0,Jun 2026
+2026-06-01,Recovery Cases - Narcotics,6580.0,6580.0,Jun 2026
+2026-06-01,Recovery Cases - Smuggling,199.0,199.0,Jun 2026
+2026-06-01,Murder,326.0,326.0,Jun 2026
+2026-06-01,Theft,836.0,836.0,Jun 2026
+2026-07-01,Other Cases,6959.0,6959.0,Jul 2026
+2026-07-01,Recovery Cases - Smuggling,236.0,236.0,Jul 2026
+2026-07-01,Theft,872.0,872.0,Jul 2026
+2026-07-01,Other,530.0,530.0,Jul 2026
+2026-07-01,Recovery Cases - Narcotics,6383.0,6383.0,Jul 2026
+2026-07-01,Burglary,297.0,297.0,Jul 2026
+2026-07-01,Woman & Child Repression,2336.0,2336.0,Jul 2026
+2026-07-01,Murder,298.0,298.0,Jul 2026
+2026-08-01,Other Cases,7278.0,7278.0,Aug 2026
+2026-08-01,Woman & Child Repression,2156.0,2156.0,Aug 2026
+2026-08-01,Theft,839.0,839.0,Aug 2026
+2026-08-01,Murder,286.0,286.0,Aug 2026
+2026-08-01,Recovery Cases - Smuggling,268.0,268.0,Aug 2026
+2026-08-01,Burglary,337.0,337.0,Aug 2026
+2026-08-01,Other,565.0,565.0,Aug 2026
+2026-08-01,Recovery Cases - Narcotics,7167.0,7167.0,Aug 2026
+2026-09-01,Burglary,281.0,281.0,Sep 2026
+2026-09-01,Other Cases,7178.0,7178.0,Sep 2026
+2026-09-01,Theft,865.0,865.0,Sep 2026
+2026-09-01,Woman & Child Repression,2113.0,2113.0,Sep 2026
+2026-09-01,Murder,297.0,297.0,Sep 2026
+2026-09-01,Other,572.0,572.0,Sep 2026
+2026-09-01,Recovery Cases - Narcotics,7101.0,7101.0,Sep 2026
+2026-09-01,Recovery Cases - Smuggling,243.0,243.0,Sep 2026

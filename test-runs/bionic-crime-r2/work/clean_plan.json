@@ -1,0 +1,4 @@
+[
+  {"op": "drop_columns", "columns": ["Recovery Total", "Total Cases"]},
+  {"op": "melt", "id_columns": ["Month Tag", "Year", "Month", "Police Unit", "Unit Type"], "name": "Crime Category", "value": "Count"}
+]

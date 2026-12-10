@@ -1,0 +1,21 @@
+{
+  "headline": "Global Temperature Trends",
+  "standfirst": "Analysis of temperature records across major metropolitan areas from 2012 to 2017",
+  "sections": [
+    {
+      "chart": "ny_trend",
+      "heading": "New York Trend",
+      "text": "Latest 290 (Oct 2017), +1.0% on a year earlier. Peak 299 in Jul 2013. 793 rows without datetime or New York are left out."
+    },
+    {
+      "chart": "la_peaks",
+      "heading": "Los Angeles Peak Moments",
+      "text": "Highest: 2012-10-01 (292). Lowest: 2015-01-02 14:00:00 (267). 3 rows without Los Angeles are left out. Showing the top 10 of 45250."
+    },
+    {
+      "chart": "mi_summary",
+      "heading": "Miami Analysis",
+      "text": "Highest: 2012-10-02 (300). Lowest: 2015-02-20 11:00:00 (275). 805 rows without Miami are left out. Showing the top 15 of 44448."
+    }
+  ]
+}

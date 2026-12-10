@@ -1,0 +1,76 @@
+{
+  "input": "F:\\Projects\\DataVisualizationSkill\\datasets\\wfp-food-prices-bd\\wfp_food_prices_bgd.csv",
+  "input_sha256": "2f0090107e98beb11e09d423f9b8a1482e6f74b854e075fa36696ec7c818c0ce",
+  "encoding": "utf-8-sig",
+  "separator": ",",
+  "output": "F:\\Projects\\DataVisualizationSkill\\dev-runs\\food\\work\\clean.parquet",
+  "rows_in": 34490,
+  "columns_in": 16,
+  "rows_out": 20519,
+  "columns_out": 8,
+  "steps": [
+    {
+      "step": "trim text",
+      "detail": "76 text cells trimmed (extra spaces, stray quotes, blanks) in commodity",
+      "rows_before": 34490,
+      "rows_after": 34490,
+      "cells_changed": 76
+    },
+    {
+      "step": "dates stored as text",
+      "detail": "'date' converted",
+      "rows_before": 34490,
+      "rows_after": 34490,
+      "cells_changed": 34490
+    },
+    {
+      "step": "plan: keep_rows",
+      "detail": "column=pricetype, in=['Retail']",
+      "rows_before": 34490,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: drop_rows",
+      "detail": "column=priceflag, contains=aggregate",
+      "rows_before": 33623,
+      "rows_after": 24415,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: drop_rows",
+      "detail": "column=market, contains=Division",
+      "rows_before": 24415,
+      "rows_after": 20519,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: drop_columns",
+      "detail": "columns=['currency', 'market_id', 'commodity_id', 'latitude', 'long…",
+      "rows_before": 20519,
+      "rows_after": 20519,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: rename",
+      "detail": "columns={'admin1': 'division', 'admin2': 'district', 'price': 'pric…",
+      "rows_before": 20519,
+      "rows_after": 20519,
+      "cells_changed": 0
+    }
+  ],
+  "missing_after": {},
+  "possible_outliers_kept": {
+    "price_bdt": 387
+  },
+  "column_kinds": {
+    "date": "date",
+    "division": "category",
+    "district": "category",
+    "market": "category",
+    "category": "category",
+    "commodity": "category",
+    "unit": "category",
+    "price_bdt": "number"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "input": "F:\\Projects\\skill-test-runs\\claude-food-r2\\wfp_food_prices_bgd.csv",
+  "input_sha256": "2f0090107e98beb11e09d423f9b8a1482e6f74b854e075fa36696ec7c818c0ce",
+  "encoding": "utf-8-sig",
+  "separator": ",",
+  "output": "F:\\Projects\\skill-test-runs\\claude-food-r2\\work\\clean.parquet",
+  "rows_in": 34490,
+  "columns_in": 16,
+  "rows_out": 33623,
+  "columns_out": 15,
+  "steps": [
+    {
+      "step": "trim text",
+      "detail": "76 text cells trimmed (extra spaces, stray quotes, blanks) in commodity",
+      "rows_before": 34490,
+      "rows_after": 34490,
+      "cells_changed": 76
+    },
+    {
+      "step": "dates stored as text",
+      "detail": "'date' converted",
+      "rows_before": 34490,
+      "rows_after": 34490,
+      "cells_changed": 34490
+    },
+    {
+      "step": "plan: keep_rows",
+      "detail": "column=pricetype, in=['Retail']",
+      "rows_before": 34490,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: drop_columns",
+      "detail": "columns=['currency']",
+      "rows_before": 33623,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: rename",
+      "detail": "columns={'admin1': 'division', 'admin2': 'district'}",
+      "rows_before": 33623,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: map_values",
+      "detail": "column=district, map={\"Cox'S Bazar\": \"Cox's Bazar\"} (3,501 cells changed)",
+      "rows_before": 33623,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: map_values",
+      "detail": "column=market, map={'Cox`s Bazar Sadar': \"Cox's Bazar Sadar\"} (1,351 cells changed)",
+      "rows_before": 33623,
+      "rows_after": 33623,
+      "cells_changed": 0
+    },
+    {
+      "step": "plan: map_values",
+      "detail": "column=commodity, map={'Apples (royal gala)': 'Apples (royal gala), per kg', 'Ban… (33,623 cells changed)",
+      "rows_before": 33623,
+      "rows_after": 33623,
+      "cells_changed": 0
+    }
+  ],
+  "missing_after": {},
+  "possible_outliers_kept": {
+    "price": 685,
+    "usdprice": 621
+  },
+  "column_kinds": {
+    "date": "date",
+    "division": "category",
+    "district": "category",
+    "market": "category",
+    "market_id": "id",
+    "latitude": "number",
+    "longitude": "number",
+    "category": "category",
+    "commodity": "category",
+    "commodity_id": "id",
+    "unit": "category",
+    "priceflag": "category",
+    "pricetype": "category",
+    "price": "number",
+    "usdprice": "number"
+  }
+}

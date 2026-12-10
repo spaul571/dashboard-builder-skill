@@ -1,0 +1,17 @@
+# Streamlit settings for the generated dashboard.
+[browser]
+# no usage statistics: the dashboard makes no network calls
+gatherUsageStats = false
+
+[server]
+# never wait for input at the terminal (agents cannot answer prompts)
+headless = true
+# only this computer can open the dashboard
+address = "127.0.0.1"
+
+[client]
+# no "Deploy" button: the dashboard stays on this computer
+toolbarMode = "minimal"
+
+[theme]
+base = "light"

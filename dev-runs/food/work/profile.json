@@ -1,0 +1,437 @@
+{
+  "file": "F:\\Projects\\DataVisualizationSkill\\datasets\\wfp-food-prices-bd\\wfp_food_prices_bgd.csv",
+  "format": "csv",
+  "encoding": "utf-8-sig",
+  "separator": ",",
+  "sha256": "2f0090107e98beb11e09d423f9b8a1482e6f74b854e075fa36696ec7c818c0ce",
+  "rows": 34490,
+  "columns": 16,
+  "duplicate_rows": 0,
+  "column_info": [
+    {
+      "name": "date",
+      "kind": "date_as_text",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 339,
+      "min": "1998-07-15",
+      "max": "2026-09-15",
+      "top": {
+        "2024-11-15": 1331,
+        "2024-10-15": 1320,
+        "2026-05-15": 1190,
+        "2024-09-15": 1091,
+        "2024-12-15": 1054,
+        "2026-07-15": 995,
+        "2026-06-15": 959,
+        "2025-04-15": 936
+      },
+      "examples": [
+        "1998-07-15",
+        "1998-08-15",
+        "1998-09-15"
+      ]
+    },
+    {
+      "name": "admin1",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 8,
+      "top": {
+        "Chittagong": 9300,
+        "Dhaka": 7089,
+        "Khulna": 4435,
+        "Rajshahi": 3929,
+        "Barisal": 3014,
+        "Rangpur": 2833,
+        "Sylhet": 2431,
+        "Mymensingh": 1459
+      },
+      "examples": [
+        "Dhaka",
+        "Chittagong",
+        "Khulna"
+      ]
+    },
+    {
+      "name": "admin2",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 63,
+      "top": {
+        "Cox'S Bazar": 3501,
+        "Dhaka": 2670,
+        "Chittagong": 2062,
+        "Rajshahi": 1213,
+        "Sylhet": 1181,
+        "Barisal": 1112,
+        "Khulna": 998,
+        "Jhalokati": 752
+      },
+      "examples": [
+        "Dhaka",
+        "Chittagong",
+        "Khulna"
+      ]
+    },
+    {
+      "name": "market",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 124,
+      "top": {
+        "Dhaka": 1504,
+        "Cox`s Bazar Sadar": 1351,
+        "Ukhia Market": 1075,
+        "Teknaf Market": 1073,
+        "Bhashan Char": 923,
+        "Dhaka Division": 713,
+        "Chittagong Division": 685,
+        "Khulna Division": 685
+      },
+      "examples": [
+        "Dhaka",
+        "Dhaka Division",
+        "Chittagong Division"
+      ]
+    },
+    {
+      "name": "market_id",
+      "kind": "id",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 124,
+      "top": {
+        "2574": 1504,
+        "4054": 1351,
+        "3162": 1075,
+        "3159": 1073,
+        "6424": 923,
+        "116": 713,
+        "114": 685,
+        "118": 685
+      },
+      "examples": [
+        "2574",
+        "116",
+        "114"
+      ]
+    },
+    {
+      "name": "latitude",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 102,
+      "min": 20.87,
+      "max": 26.33,
+      "mean": 23.5477,
+      "median": 23.62,
+      "examples": [
+        "23.81",
+        "23.72",
+        "22.33"
+      ]
+    },
+    {
+      "name": "longitude",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 100,
+      "min": 88.16,
+      "max": 92.3,
+      "mean": 90.3899,
+      "median": 90.37,
+      "examples": [
+        "90.41",
+        "91.84",
+        "89.56"
+      ]
+    },
+    {
+      "name": "category",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 8,
+      "top": {
+        "cereals and tubers": 10548,
+        "vegetables and fruits": 8264,
+        "oil and fats": 6037,
+        "pulses and nuts": 4265,
+        "meat, fish and eggs": 2924,
+        "miscellaneous food": 1461,
+        "non-food": 842,
+        "milk and dairy": 149
+      },
+      "examples": [
+        "cereals and tubers",
+        "oil and fats",
+        "pulses and nuts"
+      ]
+    },
+    {
+      "name": "commodity",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 73,
+      "top": {
+        "Wheat flour": 5052,
+        "Oil (palm)": 4687,
+        "Lentils (masur)": 4118,
+        "Rice (coarse)": 3695,
+        "Oil (soybean, fortified)": 1288,
+        "Papaya (green)": 1282,
+        "Chili (green)": 1280,
+        "Eggs (brown)": 1244
+      },
+      "examples": [
+        "Rice (coarse, BR-8/ 11/, Guti Sharna)",
+        "Wheat",
+        "Rice (coarse)"
+      ]
+    },
+    {
+      "name": "commodity_id",
+      "kind": "id",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 73,
+      "top": {
+        "58": 5052,
+        "62": 4687,
+        "61": 4118,
+        "60": 3695,
+        "1282": 1288,
+        "1114": 1282,
+        "90": 1280,
+        "1073": 1244
+      },
+      "examples": [
+        "588",
+        "84",
+        "60"
+      ]
+    },
+    {
+      "name": "unit",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 8,
+      "top": {
+        "KG": 24777,
+        "L": 6313,
+        "1 piece": 2242,
+        "100 KG": 867,
+        "500 G": 74,
+        "12 KG": 74,
+        "1 Roll": 74,
+        "10 pcs": 69
+      },
+      "examples": [
+        "100 KG",
+        "KG",
+        "L"
+      ]
+    },
+    {
+      "name": "priceflag",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "top": {
+        "actual": 25282,
+        "aggregate": 9205,
+        "actual,aggregate": 3
+      },
+      "examples": [
+        "actual",
+        "actual,aggregate",
+        "aggregate"
+      ]
+    },
+    {
+      "name": "pricetype",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "top": {
+        "Retail": 33623,
+        "Wholesale": 867
+      },
+      "examples": [
+        "Wholesale",
+        "Retail"
+      ]
+    },
+    {
+      "name": "currency",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1,
+      "top": {
+        "BDT": 34490
+      },
+      "examples": [
+        "BDT"
+      ]
+    },
+    {
+      "name": "price",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 9615,
+      "min": 3.12,
+      "max": 5804.44,
+      "mean": 151.0461,
+      "median": 67.5,
+      "examples": [
+        "1261.4",
+        "1055.6",
+        "1288.75"
+      ]
+    },
+    {
+      "name": "usdprice",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1255,
+      "min": 0.026,
+      "max": 61.08,
+      "mean": 1.6239,
+      "median": 0.65,
+      "examples": [
+        "18.41",
+        "15.41",
+        "18.81"
+      ]
+    }
+  ],
+  "sample_rows": [
+    {
+      "date": "1998-07-15",
+      "admin1": "Dhaka",
+      "admin2": "Dhaka",
+      "market": "Dhaka",
+      "market_id": "2574",
+      "latitude": "23.81",
+      "longitude": "90.41",
+      "category": "cereals and tubers",
+      "commodity": "Rice (coarse, BR-8/ 11/, Guti Sharna)",
+      "commodity_id": "588",
+      "unit": "100 KG",
+      "priceflag": "actual",
+      "pricetype": "Wholesale",
+      "currency": "BDT",
+      "price": "1261.4",
+      "usdprice": "18.41"
+    },
+    {
+      "date": "1998-07-15",
+      "admin1": "Dhaka",
+      "admin2": "Dhaka",
+      "market": "Dhaka",
+      "market_id": "2574",
+      "latitude": "23.81",
+      "longitude": "90.41",
+      "category": "cereals and tubers",
+      "commodity": "Wheat",
+      "commodity_id": "84",
+      "unit": "100 KG",
+      "priceflag": "actual",
+      "pricetype": "Wholesale",
+      "currency": "BDT",
+      "price": "1055.6",
+      "usdprice": "15.41"
+    },
+    {
+      "date": "1998-08-15",
+      "admin1": "Dhaka",
+      "admin2": "Dhaka",
+      "market": "Dhaka",
+      "market_id": "2574",
+      "latitude": "23.81",
+      "longitude": "90.41",
+      "category": "cereals and tubers",
+      "commodity": "Rice (coarse, BR-8/ 11/, Guti Sharna)",
+      "commodity_id": "588",
+      "unit": "100 KG",
+      "priceflag": "actual",
+      "pricetype": "Wholesale",
+      "currency": "BDT",
+      "price": "1288.75",
+      "usdprice": "18.81"
+    },
+    {
+      "date": "1998-08-15",
+      "admin1": "Dhaka",
+      "admin2": "Dhaka",
+      "market": "Dhaka",
+      "market_id": "2574",
+      "latitude": "23.81",
+      "longitude": "90.41",
+      "category": "cereals and tubers",
+      "commodity": "Wheat",
+      "commodity_id": "84",
+      "unit": "100 KG",
+      "priceflag": "actual",
+      "pricetype": "Wholesale",
+      "currency": "BDT",
+      "price": "1060.0",
+      "usdprice": "15.47"
+    },
+    {
+      "date": "1998-09-15",
+      "admin1": "Dhaka",
+      "admin2": "Dhaka",
+      "market": "Dhaka",
+      "market_id": "2574",
+      "latitude": "23.81",
+      "longitude": "90.41",
+      "category": "cereals and tubers",
+      "commodity": "Rice (coarse, BR-8/ 11/, Guti Sharna)",
+      "commodity_id": "588",
+      "unit": "100 KG",
+      "priceflag": "actual",
+      "pricetype": "Wholesale",
+      "currency": "BDT",
+      "price": "1415.5",
+      "usdprice": "20.66"
+    }
+  ],
+  "hints": [
+    "'date' holds dates stored as text: clean_data.py turns them into dates.",
+    "'market_id' looks like an ID: use it for labels or counts, not as a measure.",
+    "'commodity_id' looks like an ID: use it for labels or counts, not as a measure.",
+    "'unit' has 8 different units (100 KG, KG, L): never add or average values across units. Filter or chart one unit at a time.",
+    "'priceflag' has values that look like totals or averages (actual,aggregate, aggregate; 9,208 rows) mixed with detail rows. Sums would count them twice: drop them, or keep only them (plan steps 'drop_rows' / 'keep_rows').",
+    "'currency' has one value only (BDT): it adds no information (plan step 'drop_columns')."
+  ]
+}

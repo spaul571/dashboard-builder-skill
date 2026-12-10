@@ -1,0 +1,99 @@
+{
+  "time": "2026-11-20T23:03:19",
+  "request": "use /dashboard-builder skill for the wfp_food_prices_bgd.csv file.",
+  "harness": "Claude Code (VS Code extension)",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "python": "3.13.12",
+  "pythons_used": [
+    "C:\\Users\\iZUMi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+  ],
+  "skipped": [],
+  "warnings": [],
+  "packages": {
+    "streamlit": "1.59.1",
+    "pandas": "3.0.1",
+    "plotly": "6.9.0",
+    "pyarrow": "25.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "data": {
+    "file": "wfp_food_prices_bgd.csv",
+    "rows": 34490,
+    "columns": 16,
+    "hints": [
+      "'date' holds dates stored as text: clean_data.py turns them into dates.",
+      "'market_id' looks like an ID: use it for labels or counts, not as a measure.",
+      "'commodity_id' looks like an ID: use it for labels or counts, not as a measure.",
+      "'unit' has 8 different units (100 KG, KG, L): never add or average values across units. Filter or chart one unit at a time.",
+      "'priceflag' has values that look like totals or averages (actual,aggregate, aggregate; 9,208 rows) mixed with detail rows. Sums would count them twice: drop them, or keep only them (plan steps 'drop_rows' / 'keep_rows').",
+      "'currency' has one value only (BDT): it adds no information (plan step 'drop_columns')."
+    ]
+  },
+  "cleaning": {
+    "rows_in": 34490,
+    "rows_out": 33623,
+    "steps": [
+      "trim text: 76 text cells trimmed (extra spaces, stray quotes, blanks) in commodity",
+      "dates stored as text: 'date' converted",
+      "plan: keep_rows: column=pricetype, in=['Retail']",
+      "plan: drop_columns: columns=['currency']",
+      "plan: rename: columns={'admin1': 'division', 'admin2': 'district'}",
+      "plan: map_values: column=district, map={\"Cox'S Bazar\": \"Cox's Bazar\"} (3,501 cells changed)",
+      "plan: map_values: column=market, map={'Cox`s Bazar Sadar': \"Cox's Bazar Sadar\"} (1,351 cells changed)",
+      "plan: map_values: column=commodity, map={'Apples (royal gala)': 'Apples (royal gala), per kg', 'Ban… (33,623 cells changed)"
+    ]
+  },
+  "dashboard": {
+    "title": "Bangladesh food prices",
+    "charts": [
+      {
+        "type": "line",
+        "title": "Retail price over time"
+      },
+      {
+        "type": "heatmap",
+        "title": "Median price by division and year"
+      },
+      {
+        "type": "top_n",
+        "title": "Most expensive markets in 2025"
+      },
+      {
+        "type": "box",
+        "title": "Price spread by division in 2025"
+      },
+      {
+        "type": "calendar",
+        "title": "Median price by month and year"
+      }
+    ],
+    "kpis": [
+      "Median price",
+      "Median price in US dollars",
+      "Markets",
+      "Price records"
+    ],
+    "filters": [
+      "Item (price per unit)",
+      "Division",
+      "Months"
+    ]
+  },
+  "outputs": {
+    "dashboard": "out\\dashboard",
+    "page": "out\\page\\index.html"
+  },
+  "checks": {
+    "check_app.py": {
+      "ok": true,
+      "notes": []
+    },
+    "check_page.py": {
+      "ok": true,
+      "notes": []
+    }
+  },
+  "problems": [],
+  "commands": 15,
+  "minutes": 9.1
+}

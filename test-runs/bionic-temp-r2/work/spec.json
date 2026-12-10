@@ -1,0 +1,46 @@
+{
+  "title": "Global Temperature Trends",
+  "subtitle": "Analysis of temperature records across major metropolitan areas from 2012 to 2017",
+  "source": "work/clean.parquet",
+  "date": "datetime",
+  "filters": [
+    {"column": "datetime", "type": "date_range", "label": "Date Range"}
+  ],
+  "kpis": [
+    {"label": "New York Max", "column": "New York", "agg": "max"},
+    {"label": "Los Angeles Max", "column": "Los Angeles", "agg": "max"},
+    {"label": "Miami Max", "column": "Miami", "agg": "max"}
+  ],
+  "charts": [
+    {
+      "id": "ny_trend",
+      "type": "line",
+      "title": "New York Trend",
+      "x": "datetime",
+      "freq": "month",
+      "y": "New York",
+      "agg": "mean",
+      "y_label": "Temperature (K)"
+    },
+    {
+      "id": "la_peaks",
+      "type": "top_n",
+      "title": "Los Angeles Peak Moments",
+      "x": "datetime",
+      "y": "Los Angeles",
+      "agg": "max",
+      "n": 10,
+      "y_label": "Peak Temp (K)"
+    },
+    {
+      "id": "mi_summary",
+      "type": "bar",
+      "title": "Miami Analysis",
+      "x": "datetime",
+      "freq": "month",
+      "y": "Miami",
+      "agg": "mean",
+      "y_label": "Temperature (K)"
+    }
+  ]
+}

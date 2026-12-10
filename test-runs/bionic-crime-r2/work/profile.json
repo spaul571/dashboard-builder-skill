@@ -1,0 +1,527 @@
+{
+  "file": "F:\\Projects\\skill-test-runs\\bionic-crime-r2\\Bangladesh_Crime_Statistics_Jan2019-Sep2026.xlsx",
+  "format": "xlsx",
+  "sheet": "Merged Data",
+  "sheets": [
+    "Merged Data",
+    "Sources",
+    "Notes"
+  ],
+  "sha256": "fa691348ea4fe5117ac449e82c15a05ec16b6d50ba8b2ace302a8fe08b678247",
+  "rows": 1581,
+  "columns": 22,
+  "duplicate_rows": 0,
+  "column_info": [
+    {
+      "name": "Month Tag",
+      "kind": "date",
+      "dtype": "datetime64[us]",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 93,
+      "min": "2019-01-31",
+      "max": "2026-09-30",
+      "examples": [
+        "2019-01-31",
+        "2019-02-28",
+        "2019-03-31"
+      ]
+    },
+    {
+      "name": "Year",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 8,
+      "min": 2019.0,
+      "max": 2026.0,
+      "mean": 2022.3871,
+      "median": 2022.0,
+      "examples": [
+        "2019",
+        "2020",
+        "2021"
+      ]
+    },
+    {
+      "name": "Month",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 12,
+      "top": {
+        "January": 136,
+        "February": 136,
+        "March": 136,
+        "April": 136,
+        "May": 136,
+        "June": 136,
+        "July": 136,
+        "August": 136
+      },
+      "examples": [
+        "January",
+        "February",
+        "March"
+      ]
+    },
+    {
+      "name": "Police Unit",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 17,
+      "top": {
+        "DMP": 93,
+        "CMP": 93,
+        "KMP": 93,
+        "RMP": 93,
+        "BMP": 93,
+        "SMP": 93,
+        "RPMP": 93,
+        "GMP": 93
+      },
+      "examples": [
+        "DMP",
+        "CMP",
+        "KMP"
+      ]
+    },
+    {
+      "name": "Unit Type",
+      "kind": "category",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "top": {
+        "Metropolitan police": 744,
+        "Range police": 744,
+        "Railway police": 93
+      },
+      "examples": [
+        "Metropolitan police",
+        "Range police",
+        "Railway police"
+      ]
+    },
+    {
+      "name": "Dacoity",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 25,
+      "min": 0.0,
+      "max": 25.0,
+      "mean": 2.0645,
+      "median": 1.0,
+      "examples": [
+        "1",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "name": "Robbery",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 46,
+      "min": 0.0,
+      "max": 54.0,
+      "mean": 6.2701,
+      "median": 3.0,
+      "examples": [
+        "10",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "name": "Murder",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 86,
+      "min": 0.0,
+      "max": 148.0,
+      "mean": 16.7236,
+      "median": 11.0,
+      "examples": [
+        "19",
+        "9",
+        "4"
+      ]
+    },
+    {
+      "name": "Speedy Trial",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 34,
+      "min": 0.0,
+      "max": 48.0,
+      "mean": 4.7843,
+      "median": 3.0,
+      "examples": [
+        "10",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "name": "Riot",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 13,
+      "min": 0.0,
+      "max": 46.0,
+      "mean": 0.1853,
+      "median": 0.0,
+      "examples": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "name": "Woman & Child Repression",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 326,
+      "min": 0.0,
+      "max": 481.0,
+      "mean": 103.3201,
+      "median": 77.0,
+      "examples": [
+        "118",
+        "22",
+        "8"
+      ]
+    },
+    {
+      "name": "Kidnapping",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 30,
+      "min": 0.0,
+      "max": 47.0,
+      "mean": 3.1398,
+      "median": 2.0,
+      "examples": [
+        "9",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "name": "Police Assault",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 27,
+      "min": 0.0,
+      "max": 44.0,
+      "mean": 2.8488,
+      "median": 2.0,
+      "examples": [
+        "6",
+        "5",
+        "0"
+      ]
+    },
+    {
+      "name": "Burglary",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 78,
+      "min": 0.0,
+      "max": 86.0,
+      "mean": 13.3321,
+      "median": 7.0,
+      "examples": [
+        "49",
+        "6",
+        "4"
+      ]
+    },
+    {
+      "name": "Theft",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 157,
+      "min": 1.0,
+      "max": 194.0,
+      "mean": 42.575,
+      "median": 28.0,
+      "examples": [
+        "127",
+        "15",
+        "4"
+      ]
+    },
+    {
+      "name": "Other Cases",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 704,
+      "min": 1.0,
+      "max": 1452.0,
+      "mean": 372.8197,
+      "median": 338.0,
+      "examples": [
+        "411",
+        "125",
+        "16"
+      ]
+    },
+    {
+      "name": "Recovery Cases - Arms Act",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 74,
+      "min": 0.0,
+      "max": 111.0,
+      "mean": 8.709,
+      "median": 2.0,
+      "examples": [
+        "6",
+        "38",
+        "2"
+      ]
+    },
+    {
+      "name": "Recovery Cases - Explosive Act",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 33,
+      "min": 0.0,
+      "max": 51.0,
+      "mean": 1.9431,
+      "median": 0.0,
+      "examples": [
+        "3",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "name": "Recovery Cases - Narcotics",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 736,
+      "min": 0.0,
+      "max": 1981.0,
+      "mean": 367.6015,
+      "median": 206.0,
+      "examples": [
+        "1370",
+        "449",
+        "272"
+      ]
+    },
+    {
+      "name": "Recovery Cases - Smuggling",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 94,
+      "min": 0.0,
+      "max": 141.0,
+      "mean": 12.6483,
+      "median": 5.0,
+      "examples": [
+        "14",
+        "1",
+        "3"
+      ]
+    },
+    {
+      "name": "Recovery Total",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 761,
+      "min": 0.0,
+      "max": 2020.0,
+      "mean": 390.902,
+      "median": 218.0,
+      "examples": [
+        "1393",
+        "488",
+        "277"
+      ]
+    },
+    {
+      "name": "Total Cases",
+      "kind": "number",
+      "dtype": "int64",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1043,
+      "min": 3.0,
+      "max": 3775.0,
+      "mean": 958.9652,
+      "median": 711.0,
+      "examples": [
+        "2153",
+        "678",
+        "317"
+      ]
+    }
+  ],
+  "sample_rows": [
+    {
+      "Month Tag": "2019-01-31",
+      "Year": "2019",
+      "Month": "January",
+      "Police Unit": "DMP",
+      "Unit Type": "Metropolitan police",
+      "Dacoity": "1",
+      "Robbery": "10",
+      "Murder": "19",
+      "Speedy Trial": "10",
+      "Riot": "0",
+      "Woman & Child Repression": "118",
+      "Kidnapping": "9",
+      "Police Assault": "6",
+      "Burglary": "49",
+      "Theft": "127",
+      "Other Cases": "411",
+      "Recovery Cases - Arms Act": "6",
+      "Recovery Cases - Explosive Act": "3",
+      "Recovery Cases - Narcotics": "1370",
+      "Recovery Cases - Smuggling": "14",
+      "Recovery Total": "1393",
+      "Total Cases": "2153"
+    },
+    {
+      "Month Tag": "2019-01-31",
+      "Year": "2019",
+      "Month": "January",
+      "Police Unit": "CMP",
+      "Unit Type": "Metropolitan police",
+      "Dacoity": "0",
+      "Robbery": "3",
+      "Murder": "9",
+      "Speedy Trial": "5",
+      "Riot": "0",
+      "Woman & Child Repression": "22",
+      "Kidnapping": "0",
+      "Police Assault": "5",
+      "Burglary": "6",
+      "Theft": "15",
+      "Other Cases": "125",
+      "Recovery Cases - Arms Act": "38",
+      "Recovery Cases - Explosive Act": "0",
+      "Recovery Cases - Narcotics": "449",
+      "Recovery Cases - Smuggling": "1",
+      "Recovery Total": "488",
+      "Total Cases": "678"
+    },
+    {
+      "Month Tag": "2019-01-31",
+      "Year": "2019",
+      "Month": "January",
+      "Police Unit": "KMP",
+      "Unit Type": "Metropolitan police",
+      "Dacoity": "1",
+      "Robbery": "0",
+      "Murder": "4",
+      "Speedy Trial": "1",
+      "Riot": "0",
+      "Woman & Child Repression": "8",
+      "Kidnapping": "0",
+      "Police Assault": "0",
+      "Burglary": "6",
+      "Theft": "4",
+      "Other Cases": "16",
+      "Recovery Cases - Arms Act": "2",
+      "Recovery Cases - Explosive Act": "0",
+      "Recovery Cases - Narcotics": "272",
+      "Recovery Cases - Smuggling": "3",
+      "Recovery Total": "277",
+      "Total Cases": "317"
+    },
+    {
+      "Month Tag": "2019-01-31",
+      "Year": "2019",
+      "Month": "January",
+      "Police Unit": "RMP",
+      "Unit Type": "Metropolitan police",
+      "Dacoity": "0",
+      "Robbery": "4",
+      "Murder": "1",
+      "Speedy Trial": "1",
+      "Riot": "1",
+      "Woman & Child Repression": "11",
+      "Kidnapping": "0",
+      "Police Assault": "0",
+      "Burglary": "4",
+      "Theft": "6",
+      "Other Cases": "52",
+      "Recovery Cases - Arms Act": "3",
+      "Recovery Cases - Explosive Act": "0",
+      "Recovery Cases - Narcotics": "283",
+      "Recovery Cases - Smuggling": "35",
+      "Recovery Total": "321",
+      "Total Cases": "401"
+    },
+    {
+      "Month Tag": "2019-01-31",
+      "Year": "2019",
+      "Month": "January",
+      "Police Unit": "BMP",
+      "Unit Type": "Metropolitan police",
+      "Dacoity": "0",
+      "Robbery": "0",
+      "Murder": "0",
+      "Speedy Trial": "0",
+      "Riot": "0",
+      "Woman & Child Repression": "14",
+      "Kidnapping": "1",
+      "Police Assault": "0",
+      "Burglary": "4",
+      "Theft": "6",
+      "Other Cases": "49",
+      "Recovery Cases - Arms Act": "1",
+      "Recovery Cases - Explosive Act": "0",
+      "Recovery Cases - Narcotics": "91",
+      "Recovery Cases - Smuggling": "0",
+      "Recovery Total": "92",
+      "Total Cases": "166"
+    }
+  ],
+  "hints": [
+    "17 number columns: if they measure the same thing (for example one column per crime type), reshape them into long form with plan step 'melt' to chart and filter them together. Leave out columns that are totals of the others.",
+    "'Recovery Total', 'Total Cases' look like totals of other columns: never add them to those columns."
+  ]
+}

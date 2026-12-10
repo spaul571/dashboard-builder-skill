@@ -1,0 +1,88 @@
+{
+  "data": {
+    "rows": "23,715",
+    "columns": "7",
+    "first": "Jan 2019",
+    "last": "Sep 2026",
+    "source": "crime_data",
+    "rows_original": "1,581"
+  },
+  "kpi": {
+    "total_cases": "1.52M",
+    "reported_records": "23,715",
+    "case_intensity": "63.9"
+  },
+  "trend_line": {
+    "title": "Trend of Crime Cases Over Time",
+    "type": "line",
+    "caption": "Latest 18,650 (Sep 2026), +20.9% on a year earlier. Peak 20,955 in May 2019.",
+    "note": "",
+    "facts": {
+      "first": "17,484",
+      "first_period": "Jan 2019",
+      "last": "18,650",
+      "last_period": "Sep 2026",
+      "change_pct": "+6.7%",
+      "peak": "20,955",
+      "peak_period": "May 2019",
+      "low": "8,833",
+      "low_period": "Aug 2024",
+      "mean": "16,302",
+      "periods": "93",
+      "yoy_pct": "+20.9%",
+      "year_ago": "15,431"
+    }
+  },
+  "top_categories": {
+    "title": "Top 10 Crime Categories",
+    "type": "top_n",
+    "caption": "Highest: Other Cases (589,428, 38.9% of the total). Lowest: Riot (293).",
+    "note": "Showing the top 10 of 15.",
+    "facts": {
+      "top": "Other Cases",
+      "top_value": "589,428",
+      "bottom": "Riot",
+      "bottom_value": "293",
+      "groups": "10",
+      "second": "Recovery Cases - Narcotics",
+      "second_value": "581,178",
+      "top_vs_bottom": "2,011.7",
+      "total": "1.52M",
+      "top_share": "38.9%",
+      "top3_share": "88.0%"
+    }
+  },
+  "unit_comparison": {
+    "title": "Crime Volume by Police Unit",
+    "type": "bar",
+    "caption": "Highest: Dhaka Range (240,922, 15.9% of the total). Lowest: Railway Range (5,433).",
+    "note": "Showing the top 15 of 17.",
+    "facts": {
+      "top": "Dhaka Range",
+      "top_value": "240,922",
+      "bottom": "Railway Range",
+      "bottom_value": "5,433",
+      "groups": "15",
+      "second": "Chittagong Range",
+      "second_value": "228,127",
+      "top_vs_bottom": "44.3",
+      "total": "1.52M",
+      "top_share": "15.9%",
+      "top3_share": "43.1%"
+    }
+  },
+  "category_share": {
+    "title": "Distribution of Crime Categories Over Time",
+    "type": "stacked_bar",
+    "caption": "Largest part overall: Other Cases (38.9%). In Sep 2026: Other Cases, 38.5%.",
+    "note": "",
+    "facts": {
+      "largest_part": "Other Cases",
+      "parts": "8",
+      "largest_share": "38.9%",
+      "latest_period": "Sep 2026",
+      "latest_largest_part": "Other Cases",
+      "latest_largest_share": "38.5%"
+    }
+  }
+}

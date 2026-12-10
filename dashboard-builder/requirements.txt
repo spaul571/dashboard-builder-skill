@@ -1,0 +1,9 @@
+# Python 3.10 or newer. Tested on Windows with three sets of versions:
+#   old:  Python 3.10, streamlit 1.32, pandas 1.5, plotly 5.18, pyarrow 14
+#   mid:  Python 3.13, streamlit 1.41, pandas 2.2, plotly 5.24, pyarrow 18
+#   new:  Python 3.13, streamlit 1.67, pandas 3.1, plotly 7.1,  pyarrow 26
+streamlit>=1.32
+plotly>=5.18
+pandas>=1.5
+pyarrow>=14
+openpyxl>=3.1

@@ -1,0 +1,184 @@
+{
+  "title": "Bangladesh Police crime statistics",
+  "subtitle": "Cases recorded each month by 17 police units, January 2019 to September 2026",
+  "source": "Bangladesh Police Headquarters monthly crime tables (police.gov.bd), merged in Bangladesh_Crime_Statistics_Jan2019-Sep2026.xlsx",
+  "date": "Month Tag",
+  "filters": [
+    {
+      "column": "Police Unit",
+      "type": "multiselect",
+      "label": "Police unit"
+    },
+    {
+      "column": "Unit Type",
+      "type": "multiselect",
+      "label": "Unit type"
+    },
+    {
+      "column": "Case type",
+      "type": "multiselect",
+      "label": "Case type"
+    },
+    {
+      "column": "Month Tag",
+      "type": "date_range",
+      "label": "Months"
+    }
+  ],
+  "kpis": [
+    {
+      "id": "cases",
+      "label": "Cases recorded",
+      "column": "Cases",
+      "agg": "sum"
+    },
+    {
+      "id": "murder",
+      "label": "Murder cases",
+      "column": "Cases",
+      "agg": "sum",
+      "where": {
+        "column": "Case type",
+        "in": [
+          "Murder"
+        ]
+      }
+    },
+    {
+      "id": "robbery_dacoity",
+      "label": "Robbery and dacoity cases",
+      "column": "Cases",
+      "agg": "sum",
+      "where": {
+        "column": "Case type",
+        "in": [
+          "Robbery",
+          "Dacoity"
+        ]
+      }
+    },
+    {
+      "id": "narcotics",
+      "label": "Narcotics recovery cases",
+      "column": "Cases",
+      "agg": "sum",
+      "where": {
+        "column": "Case type",
+        "in": [
+          "Narcotics recovery"
+        ]
+      }
+    }
+  ],
+  "charts": [
+    {
+      "id": "trend",
+      "type": "line",
+      "title": "Cases recorded each month",
+      "x": "Month Tag",
+      "freq": "month",
+      "y": "Cases",
+      "agg": "sum",
+      "ma": 12,
+      "unit": "cases",
+      "x_label": "Month",
+      "y_label": "Cases per month",
+      "events": [
+        {
+          "date": "2020-03-26",
+          "label": "COVID-19 shutdown"
+        },
+        {
+          "date": "2024-08-05",
+          "label": "5 Aug 2024"
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "type": "top_n",
+      "title": "Most recorded case types",
+      "x": "Case type",
+      "y": "Cases",
+      "agg": "sum",
+      "n": 10,
+      "unit": "cases",
+      "x_label": "Case type",
+      "y_label": "Cases recorded"
+    },
+    {
+      "id": "units",
+      "type": "top_n",
+      "title": "Police units recording the most cases",
+      "x": "Police Unit",
+      "y": "Cases",
+      "agg": "sum",
+      "n": 10,
+      "unit": "cases",
+      "x_label": "Police unit",
+      "y_label": "Cases recorded"
+    },
+    {
+      "id": "narcotics",
+      "type": "line",
+      "title": "Narcotics recovery cases each quarter",
+      "x": "Month Tag",
+      "freq": "quarter",
+      "y": "Cases",
+      "agg": "sum",
+      "unit": "cases",
+      "where": {
+        "column": "Case type",
+        "in": [
+          "Narcotics recovery"
+        ]
+      },
+      "x_label": "Quarter",
+      "y_label": "Cases per quarter",
+      "events": [
+        {
+          "date": "2024-08-05",
+          "label": "5 Aug 2024"
+        }
+      ]
+    },
+    {
+      "id": "violent",
+      "type": "line",
+      "title": "Robbery, dacoity and kidnapping each quarter",
+      "x": "Month Tag",
+      "freq": "quarter",
+      "color": "Case type",
+      "y": "Cases",
+      "agg": "sum",
+      "unit": "cases",
+      "where": {
+        "column": "Case type",
+        "in": [
+          "Robbery",
+          "Dacoity",
+          "Kidnapping"
+        ]
+      },
+      "x_label": "Quarter",
+      "y_label": "Cases per quarter",
+      "events": [
+        {
+          "date": "2024-08-05",
+          "label": "5 Aug 2024"
+        }
+      ]
+    },
+    {
+      "id": "season",
+      "type": "calendar",
+      "title": "Cases by month and year",
+      "x": "Month Tag",
+      "value": "Cases",
+      "agg": "sum",
+      "unit": "cases",
+      "x_label": "Month",
+      "y_label": "Year"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "headline": "Bangladesh Crime Statistics (2019-2026)",
+  "standfirst": "A comprehensive analysis of crime trends, types, and regional distribution.",
+  "sections": [
+    {
+      "chart": "trend_line",
+      "heading": "Trend of Crime Cases Over Time",
+      "text": "Latest 18,650 (Sep 2026), +20.9% on a year earlier. Peak 20,955 in May 2019."
+    },
+    {
+      "chart": "top_categories",
+      "heading": "Top 10 Crime Categories",
+      "text": "Highest: Other Cases (589,428, 38.9% of the total). Lowest: Riot (293). Showing the top 10 of 15."
+    },
+    {
+      "chart": "unit_comparison",
+      "heading": "Crime Volume by Police Unit",
+      "text": "Highest: Dhaka Range (240,922, 15.9% of the total). Lowest: Railway Range (5,433). Showing the top 15 of 17."
+    },
+    {
+      "chart": "category_share",
+      "heading": "Distribution of Crime Categories Over Time",
+      "text": "Largest part overall: Other Cases (38.9%). In Sep 2026: Other Cases, 38.5%."
+    }
+  ]
+}

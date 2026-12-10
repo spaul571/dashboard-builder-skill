@@ -1,0 +1,7 @@
+[
+  {"op": "keep_rows", "column": "pricetype", "in": ["Retail"]},
+  {"op": "drop_rows", "column": "priceflag", "contains": "aggregate"},
+  {"op": "drop_rows", "column": "market", "contains": "Division"},
+  {"op": "drop_columns", "columns": ["currency", "market_id", "commodity_id", "latitude", "longitude", "usdprice", "pricetype", "priceflag"]},
+  {"op": "rename", "columns": {"admin1": "division", "admin2": "district", "price": "price_bdt"}}
+]

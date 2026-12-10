@@ -1,0 +1,17 @@
+{
+  "headline": "Coarse rice costs far more than in {trend.first_period}, but has eased since its {trend.peak_period} peak",
+  "standfirst": "The World Food Programme data hold {kpi.records} retail prices for coarse rice from {kpi.markets} markets, {data.first} to {data.last}. In {trend.last_period} the median price was {trend.last} a kilo, {trend.yoy_pct} on a year earlier.",
+  "sections": [
+    {"chart": "trend", "heading": "A long climb, then a step back from the peak",
+     "text": "The monthly median price of coarse rice went from {trend.first} a kilo in {trend.first_period} to {trend.last} in {trend.last_period}, a change of {trend.change_pct}. It reached its highest level, {trend.peak}, in {trend.peak_period}, and has fallen back since.\n\nUntil mid-2020 the line rests on a few division-wide price series. After that it is the median of dozens of local markets, so part of any change around that time reflects which markets are counted."},
+    {"chart": "regions", "heading": "Every division is dearer than when its records begin",
+     "text": "Prices rose in every division. The lowest yearly median on record is {regions.min_value}, in {regions.min_y} in {regions.min_x}; the highest is {regions.max_value}, in {regions.max_y} in {regions.max_x}.\n\nRangpur and Mymensingh have prices only from 2020, when district markets join the data."},
+    {"chart": "top_markets", "heading": "{top_markets.top} was the dearest market in 2025",
+     "text": "In 2025 {top_markets.top} had the highest median price, {top_markets.top_value}, followed by {top_markets.second} ({top_markets.second_value}). {top_markets.bottom} was the cheapest market with 2025 prices, at {top_markets.bottom_value}, so the dearest market's median was {top_markets.top_vs_bottom} times the cheapest.\n\nSome markets reported for only part of the year, so small gaps between neighbours in this list are not firm."},
+    {"chart": "spread", "heading": "Rice cost most in {spread.highest_group} in 2025 and least in {spread.lowest_group}",
+     "text": "In 2025 the median price ranged from {spread.lowest_median} in {spread.lowest_group} to {spread.highest_median} in {spread.highest_group}. Prices also varied between markets within each division."},
+    {"chart": "seasonal", "heading": "The seasons matter less than the long-run rise",
+     "text": "Averaged over all years, {seasonal.peak_month} has the highest median price ({seasonal.peak_month_value}) and {seasonal.low_month} the lowest ({seasonal.low_month_value}): a small gap next to the climb since {trend.first_period}. The dearest single month on record was {seasonal.peak_cell}, at {seasonal.peak_cell_value}."}
+  ],
+  "closing": "These are retail prices in taka, not adjusted for inflation. The {data.rows_removed} wholesale prices in the file, all from Dhaka, were set aside so that retail and wholesale prices are never averaged together. Prices that WFP flags as aggregated, which are most readings from mid-2020 to mid-2024, are kept: none repeats another reading for the same market, item and month."
+}

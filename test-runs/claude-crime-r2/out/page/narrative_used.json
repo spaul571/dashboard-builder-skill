@@ -1,0 +1,37 @@
+{
+  "headline": "Robbery, dacoity and kidnapping have more than doubled since 2019",
+  "standfirst": "Bangladesh Police recorded {kpi.cases} cases from {data.first} to {data.last}. The total dipped and recovered, moving mostly with drug seizure cases. The steadier rise is in robbery, dacoity and kidnapping: {violent.change_pct} between {violent.first_period} and {violent.last_period}.",
+  "sections": [
+    {
+      "chart": "trend",
+      "heading": "The total fell to its lowest in August 2024, then recovered",
+      "text": "Police recorded {trend.mean} in an average month. The quietest month was {trend.low_period}, with {trend.low}, when police operations partly broke down after the change of government in early August 2024. The COVID lockdown in spring 2020 caused a similar drop.\n\nThe count has recovered since: {trend.last} in {trend.last_period}, {trend.yoy_pct} on a year earlier. The busiest month on record is still {trend.peak_period}, with {trend.peak}."
+    },
+    {
+      "chart": "types",
+      "heading": "Three case types make up most of the record",
+      "text": "{types.top} leads with {types.top_value}, {types.top_share} of all cases. It is the police tables' head for every offence not listed separately. {types.second} follows with {types.second_value}, and woman and child repression comes third. Together the three make up {types.top3_share} of all cases.\n\n{types.bottom} is the rarest type, with {types.bottom_value}."
+    },
+    {
+      "chart": "narcotics",
+      "heading": "Drug seizure cases drive most of the swings",
+      "text": "Narcotics recovery cases are opened by police after searches and seizures, so they follow police activity more than crime. They peaked at {narcotics.peak} in {narcotics.peak_period} and fell to {narcotics.low} in {narcotics.low_period}.\n\nThey are rising again: {narcotics.last} in {narcotics.last_period}, {narcotics.yoy_pct} on a year earlier. That is still below {narcotics.first_period}, when police opened {narcotics.first}."
+    },
+    {
+      "chart": "violent",
+      "heading": "Robbery, dacoity and kidnapping more than doubled",
+      "text": "Together these three crimes went from {violent.first} in {violent.first_period} to {violent.last} in {violent.last_period} ({violent.change_pct}). Their lowest quarter was {violent.low_period}, during the COVID lockdown, with {violent.low}. Their highest was {violent.peak_period}, with {violent.peak}.\n\nThe climb steepened after August 2024. The latest quarter is {violent.yoy_pct} on a year earlier, but still far above the level of {violent.first_period}."
+    },
+    {
+      "chart": "units",
+      "heading": "Dhaka and Chittagong ranges record the most cases",
+      "text": "{units.top} recorded {units.top_value} ({units.top_share} of the total) and {units.second} {units.second_value}. The three largest units hold {units.top3_share} of all cases.\n\nRange police cover groups of districts, while metropolitan police cover one city, so these totals reflect the size of each area, not a crime rate. {units.bottom}, which polices the railways, recorded the fewest: {units.bottom_value}."
+    },
+    {
+      "chart": "season",
+      "heading": "March is the busiest month on average, December the quietest",
+      "text": "Averaged over the years, the busiest calendar month is {season.peak_month} ({season.peak_month_value}) and the quietest is {season.low_month} ({season.low_month_value}). The single busiest month was {season.peak_cell}, with {season.peak_cell_value}.\n\nThe grid also shows the two breaks in recording: spring 2020 and August 2024."
+    }
+  ],
+  "closing": "These are cases recorded by police, not all crimes committed: recording depends on victims coming forward and on police capacity. Recovery cases (narcotics, arms, explosives, smuggling) are opened by police themselves. From August 2024 to September 2025 several monthly murder counts include cases filed late for older incidents, so murder in those months is overstated. The figures are the monthly tables as published; the police's later annual summaries revise a few of them for 2024 and 2025."
+}

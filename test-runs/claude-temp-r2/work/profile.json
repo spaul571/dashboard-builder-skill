@@ -1,0 +1,850 @@
+{
+  "file": "F:\\Projects\\skill-test-runs\\claude-temp-r2\\temperature.csv",
+  "format": "csv",
+  "encoding": "utf-8-sig",
+  "separator": ",",
+  "sha256": "c6d66499febd6395834a12e25b50b38081e4399c3e999bfd8bf41c477e2a38d0",
+  "rows": 45253,
+  "columns": 37,
+  "duplicate_rows": 0,
+  "column_info": [
+    {
+      "name": "datetime",
+      "kind": "date_as_text",
+      "dtype": "str",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 45253,
+      "min": "2012-10-01",
+      "max": "2017-11-30",
+      "top": {
+        "2012-10-01 12:00:00": 1,
+        "2012-10-01 13:00:00": 1,
+        "2012-10-01 14:00:00": 1,
+        "2012-10-01 15:00:00": 1,
+        "2012-10-01 16:00:00": 1,
+        "2012-10-01 17:00:00": 1,
+        "2012-10-01 18:00:00": 1,
+        "2012-10-01 19:00:00": 1
+      },
+      "examples": [
+        "2012-10-01 12:00:00",
+        "2012-10-01 13:00:00",
+        "2012-10-01 14:00:00"
+      ]
+    },
+    {
+      "name": "Vancouver",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 795,
+      "missing_pct": 1.8,
+      "unique": 9744,
+      "min": 245.15,
+      "max": 307.0,
+      "mean": 283.8627,
+      "median": 283.45,
+      "examples": [
+        "284.63",
+        "284.62904131",
+        "284.626997923"
+      ]
+    },
+    {
+      "name": "Portland",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 15279,
+      "min": 262.37,
+      "max": 312.52,
+      "mean": 284.9929,
+      "median": 284.32,
+      "examples": [
+        "282.08",
+        "282.083251974",
+        "282.091866475"
+      ]
+    },
+    {
+      "name": "San Francisco",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 793,
+      "missing_pct": 1.8,
+      "unique": 13807,
+      "min": 272.3,
+      "max": 313.62,
+      "mean": 288.1558,
+      "median": 287.61,
+      "examples": [
+        "289.48",
+        "289.474992813",
+        "289.460618112"
+      ]
+    },
+    {
+      "name": "Seattle",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 14697,
+      "min": 263.78,
+      "max": 307.3,
+      "mean": 284.4096,
+      "median": 283.94,
+      "examples": [
+        "281.8",
+        "281.797216632",
+        "281.789832606"
+      ]
+    },
+    {
+      "name": "Los Angeles",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 14395,
+      "min": 266.503666667,
+      "max": 315.47,
+      "mean": 290.8461,
+      "median": 290.53,
+      "examples": [
+        "291.87",
+        "291.868185522",
+        "291.862844459"
+      ]
+    },
+    {
+      "name": "San Diego",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 14289,
+      "min": 265.783333333,
+      "max": 313.36,
+      "mean": 290.215,
+      "median": 290.11875,
+      "examples": [
+        "291.53",
+        "291.533500952",
+        "291.543355079"
+      ]
+    },
+    {
+      "name": "Las Vegas",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16268,
+      "min": 260.561333333,
+      "max": 318.64,
+      "mean": 292.4249,
+      "median": 292.0274863945,
+      "examples": [
+        "293.41",
+        "293.403141271",
+        "293.392177052"
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 15540,
+      "min": 266.059,
+      "max": 321.22,
+      "mean": 295.4934,
+      "median": 295.58666666700003,
+      "examples": [
+        "296.6",
+        "296.608508543",
+        "296.631487354"
+      ]
+    },
+    {
+      "name": "Albuquerque",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 15985,
+      "min": 255.042333333,
+      "max": 312.71,
+      "mean": 285.6179,
+      "median": 286.12,
+      "examples": [
+        "285.12",
+        "285.154558187",
+        "285.233951595"
+      ]
+    },
+    {
+      "name": "Denver",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16387,
+      "min": 247.727666667,
+      "max": 313.75,
+      "mean": 282.8394,
+      "median": 282.97066666650005,
+      "examples": [
+        "284.61",
+        "284.607305531",
+        "284.5999178"
+      ]
+    },
+    {
+      "name": "San Antonio",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 15178,
+      "min": 265.05,
+      "max": 313.66,
+      "mean": 293.7856,
+      "median": 295.18425,
+      "examples": [
+        "289.29",
+        "289.303648787",
+        "289.338496754"
+      ]
+    },
+    {
+      "name": "Dallas",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 4,
+      "missing_pct": 0.0,
+      "unique": 15720,
+      "min": 261.610333333,
+      "max": 314.4,
+      "mean": 292.3759,
+      "median": 293.563,
+      "examples": [
+        "289.74",
+        "289.762974207",
+        "289.830766948"
+      ]
+    },
+    {
+      "name": "Houston",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 14887,
+      "min": 267.57,
+      "max": 312.91,
+      "mean": 294.2043,
+      "median": 295.66,
+      "examples": [
+        "288.27",
+        "288.297575758",
+        "288.334343434"
+      ]
+    },
+    {
+      "name": "Kansas City",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16180,
+      "min": 249.556333333,
+      "max": 310.97,
+      "mean": 286.6417,
+      "median": 288.062,
+      "examples": [
+        "289.98",
+        "289.997635363",
+        "290.038150556"
+      ]
+    },
+    {
+      "name": "Minneapolis",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 13,
+      "missing_pct": 0.0,
+      "unique": 16740,
+      "min": 242.336666667,
+      "max": 308.24,
+      "mean": 280.7005,
+      "median": 281.639,
+      "examples": [
+        "286.87",
+        "286.893635588",
+        "286.951400772"
+      ]
+    },
+    {
+      "name": "Saint Louis",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16104,
+      "min": 251.05,
+      "max": 311.59,
+      "mean": 286.6759,
+      "median": 287.7665,
+      "examples": [
+        "286.18",
+        "286.185246029",
+        "286.199194111"
+      ]
+    },
+    {
+      "name": "Chicago",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 16260,
+      "min": 248.89,
+      "max": 308.48,
+      "mean": 283.3506,
+      "median": 283.94066666649996,
+      "examples": [
+        "284.01",
+        "284.054690974",
+        "284.177412183"
+      ]
+    },
+    {
+      "name": "Nashville",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 2,
+      "missing_pct": 0.0,
+      "unique": 15663,
+      "min": 256.326333333,
+      "max": 309.15,
+      "mean": 288.5663,
+      "median": 289.970333333,
+      "examples": [
+        "287.41",
+        "287.42136028",
+        "287.454636935"
+      ]
+    },
+    {
+      "name": "Indianapolis",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 7,
+      "missing_pct": 0.0,
+      "unique": 16272,
+      "min": 244.866333333,
+      "max": 312.04,
+      "mean": 284.7719,
+      "median": 285.92933333350004,
+      "examples": [
+        "283.85",
+        "283.889393939",
+        "283.941919192"
+      ]
+    },
+    {
+      "name": "Atlanta",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 6,
+      "missing_pct": 0.0,
+      "unique": 15157,
+      "min": 259.5,
+      "max": 310.76,
+      "mean": 289.7727,
+      "median": 291.05,
+      "examples": [
+        "294.03",
+        "294.03534141",
+        "294.049702185"
+      ]
+    },
+    {
+      "name": "Detroit",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16085,
+      "min": 243.483333333,
+      "max": 308.05,
+      "mean": 282.9717,
+      "median": 283.54,
+      "examples": [
+        "284.03",
+        "284.069789234",
+        "284.173964682"
+      ]
+    },
+    {
+      "name": "Jacksonville",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 14624,
+      "min": 268.61,
+      "max": 310.15,
+      "mean": 294.3334,
+      "median": 295.64,
+      "examples": [
+        "298.17",
+        "298.205229759",
+        "298.299595186"
+      ]
+    },
+    {
+      "name": "Charlotte",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 15482,
+      "min": 255.658333333,
+      "max": 310.9,
+      "mean": 288.8975,
+      "median": 290.12,
+      "examples": [
+        "288.65",
+        "288.650172214",
+        "288.650581705"
+      ]
+    },
+    {
+      "name": "Miami",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 805,
+      "missing_pct": 1.8,
+      "unique": 13164,
+      "min": 275.233333333,
+      "max": 308.68,
+      "mean": 298.1813,
+      "median": 298.88,
+      "examples": [
+        "299.72",
+        "299.732517698",
+        "299.76657946"
+      ]
+    },
+    {
+      "name": "Pittsburgh",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 15850,
+      "min": 249.422666667,
+      "max": 306.29,
+      "mean": 284.0539,
+      "median": 285.22,
+      "examples": [
+        "281.0",
+        "281.024767377",
+        "281.088318736"
+      ]
+    },
+    {
+      "name": "Toronto",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 1,
+      "missing_pct": 0.0,
+      "unique": 16201,
+      "min": 247.3,
+      "max": 307.28,
+      "mean": 281.9412,
+      "median": 282.35,
+      "examples": [
+        "286.26",
+        "286.262540958",
+        "286.269518418"
+      ]
+    },
+    {
+      "name": "Philadelphia",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 15697,
+      "min": 250.39,
+      "max": 308.0,
+      "mean": 285.3742,
+      "median": 285.9275833335,
+      "examples": [
+        "285.63",
+        "285.663207797",
+        "285.756824139"
+      ]
+    },
+    {
+      "name": "New York",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 793,
+      "missing_pct": 1.8,
+      "unique": 10596,
+      "min": 250.774,
+      "max": 310.24,
+      "mean": 285.4004,
+      "median": 285.87,
+      "examples": [
+        "288.22",
+        "288.24767617",
+        "288.326939663"
+      ]
+    },
+    {
+      "name": "Montreal",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 11157,
+      "min": 243.3,
+      "max": 307.88,
+      "mean": 280.343,
+      "median": 281.109,
+      "examples": [
+        "285.83",
+        "285.834649953",
+        "285.847789539"
+      ]
+    },
+    {
+      "name": "Boston",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 3,
+      "missing_pct": 0.0,
+      "unique": 15723,
+      "min": 249.54,
+      "max": 308.0,
+      "mean": 283.7798,
+      "median": 284.13325,
+      "examples": [
+        "287.17",
+        "287.186092094",
+        "287.23167159"
+      ]
+    },
+    {
+      "name": "Beersheba",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 798,
+      "missing_pct": 1.8,
+      "unique": 16570,
+      "min": 272.179,
+      "max": 314.82,
+      "mean": 291.522,
+      "median": 290.932666667,
+      "examples": [
+        "307.59",
+        "307.391512749",
+        "307.145199718"
+      ]
+    },
+    {
+      "name": "Tel Aviv District",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 793,
+      "missing_pct": 1.8,
+      "unique": 9359,
+      "min": 271.049,
+      "max": 320.93,
+      "mean": 294.5123,
+      "median": 294.9,
+      "examples": [
+        "305.47",
+        "304.31",
+        "304.281841331"
+      ]
+    },
+    {
+      "name": "Eilat",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 792,
+      "missing_pct": 1.8,
+      "unique": 13900,
+      "min": 271.15,
+      "max": 320.15,
+      "mean": 296.4973,
+      "median": 296.15,
+      "examples": [
+        "309.1",
+        "310.58",
+        "310.495769231"
+      ]
+    },
+    {
+      "name": "Haifa",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 798,
+      "missing_pct": 1.8,
+      "unique": 13424,
+      "min": 271.15,
+      "max": 320.93,
+      "mean": 295.2664,
+      "median": 294.82,
+      "examples": [
+        "304.4",
+        "302.4",
+        "303.11"
+      ]
+    },
+    {
+      "name": "Nahariyya",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 797,
+      "missing_pct": 1.8,
+      "unique": 14067,
+      "min": 268.682,
+      "max": 313.15,
+      "mean": 294.0948,
+      "median": 294.15,
+      "examples": [
+        "304.4",
+        "302.4",
+        "303.11"
+      ]
+    },
+    {
+      "name": "Jerusalem",
+      "kind": "number",
+      "dtype": "float64",
+      "missing": 793,
+      "missing_pct": 1.8,
+      "unique": 15186,
+      "min": 272.974,
+      "max": 317.04,
+      "mean": 293.1843,
+      "median": 292.996,
+      "examples": [
+        "303.5",
+        "300.2",
+        "302.53"
+      ]
+    }
+  ],
+  "sample_rows": [
+    {
+      "datetime": "2012-10-01 12:00:00",
+      "Vancouver": "nan",
+      "Portland": "nan",
+      "San Francisco": "nan",
+      "Seattle": "nan",
+      "Los Angeles": "nan",
+      "San Diego": "nan",
+      "Las Vegas": "nan",
+      "Phoenix": "nan",
+      "Albuquerque": "nan",
+      "Denver": "nan",
+      "San Antonio": "nan",
+      "Dallas": "nan",
+      "Houston": "nan",
+      "Kansas City": "nan",
+      "Minneapolis": "nan",
+      "Saint Louis": "nan",
+      "Chicago": "nan",
+      "Nashville": "nan",
+      "Indianapolis": "nan",
+      "Atlanta": "nan",
+      "Detroit": "nan",
+      "Jacksonville": "nan",
+      "Charlotte": "nan",
+      "Miami": "nan",
+      "Pittsburgh": "nan",
+      "Toronto": "nan",
+      "Philadelphia": "nan",
+      "New York": "nan",
+      "Montreal": "nan",
+      "Boston": "nan",
+      "Beersheba": "nan",
+      "Tel Aviv District": "nan",
+      "Eilat": "309.1",
+      "Haifa": "nan",
+      "Nahariyya": "nan",
+      "Jerusalem": "nan"
+    },
+    {
+      "datetime": "2012-10-01 13:00:00",
+      "Vancouver": "284.63",
+      "Portland": "282.08",
+      "San Francisco": "289.48",
+      "Seattle": "281.8",
+      "Los Angeles": "291.87",
+      "San Diego": "291.53",
+      "Las Vegas": "293.41",
+      "Phoenix": "296.6",
+      "Albuquerque": "285.12",
+      "Denver": "284.61",
+      "San Antonio": "289.29",
+      "Dallas": "289.74",
+      "Houston": "288.27",
+      "Kansas City": "289.98",
+      "Minneapolis": "286.87",
+      "Saint Louis": "286.18",
+      "Chicago": "284.01",
+      "Nashville": "287.41",
+      "Indianapolis": "283.85",
+      "Atlanta": "294.03",
+      "Detroit": "284.03",
+      "Jacksonville": "298.17",
+      "Charlotte": "288.65",
+      "Miami": "299.72",
+      "Pittsburgh": "281.0",
+      "Toronto": "286.26",
+      "Philadelphia": "285.63",
+      "New York": "288.22",
+      "Montreal": "285.83",
+      "Boston": "287.17",
+      "Beersheba": "307.59",
+      "Tel Aviv District": "305.47",
+      "Eilat": "310.58",
+      "Haifa": "304.4",
+      "Nahariyya": "304.4",
+      "Jerusalem": "303.5"
+    },
+    {
+      "datetime": "2012-10-01 14:00:00",
+      "Vancouver": "284.62904131",
+      "Portland": "282.083251974",
+      "San Francisco": "289.474992813",
+      "Seattle": "281.797216632",
+      "Los Angeles": "291.868185522",
+      "San Diego": "291.533500952",
+      "Las Vegas": "293.403141271",
+      "Phoenix": "296.608508543",
+      "Albuquerque": "285.154558187",
+      "Denver": "284.607305531",
+      "San Antonio": "289.303648787",
+      "Dallas": "289.762974207",
+      "Houston": "288.297575758",
+      "Kansas City": "289.997635363",
+      "Minneapolis": "286.893635588",
+      "Saint Louis": "286.185246029",
+      "Chicago": "284.054690974",
+      "Nashville": "287.42136028",
+      "Indianapolis": "283.889393939",
+      "Atlanta": "294.03534141",
+      "Detroit": "284.069789234",
+      "Jacksonville": "298.205229759",
+      "Charlotte": "288.650172214",
+      "Miami": "299.732517698",
+      "Pittsburgh": "281.024767377",
+      "Toronto": "286.262540958",
+      "Philadelphia": "285.663207797",
+      "New York": "288.24767617",
+      "Montreal": "285.834649953",
+      "Boston": "287.186092094",
+      "Beersheba": "307.59",
+      "Tel Aviv District": "304.31",
+      "Eilat": "310.495769231",
+      "Haifa": "304.4",
+      "Nahariyya": "304.4",
+      "Jerusalem": "303.5"
+    },
+    {
+      "datetime": "2012-10-01 15:00:00",
+      "Vancouver": "284.626997923",
+      "Portland": "282.091866475",
+      "San Francisco": "289.460618112",
+      "Seattle": "281.789832606",
+      "Los Angeles": "291.862844459",
+      "San Diego": "291.543355079",
+      "Las Vegas": "293.392177052",
+      "Phoenix": "296.631487354",
+      "Albuquerque": "285.233951595",
+      "Denver": "284.5999178",
+      "San Antonio": "289.338496754",
+      "Dallas": "289.830766948",
+      "Houston": "288.334343434",
+      "Kansas City": "290.038150556",
+      "Minneapolis": "286.951400772",
+      "Saint Louis": "286.199194111",
+      "Chicago": "284.177412183",
+      "Nashville": "287.454636935",
+      "Indianapolis": "283.941919192",
+      "Atlanta": "294.049702185",
+      "Detroit": "284.173964682",
+      "Jacksonville": "298.299595186",
+      "Charlotte": "288.650581705",
+      "Miami": "299.76657946",
+      "Pittsburgh": "281.088318736",
+      "Toronto": "286.269518418",
+      "Philadelphia": "285.756824139",
+      "New York": "288.326939663",
+      "Montreal": "285.847789539",
+      "Boston": "287.23167159",
+      "Beersheba": "307.391512749",
+      "Tel Aviv District": "304.281841331",
+      "Eilat": "310.411538462",
+      "Haifa": "304.4",
+      "Nahariyya": "304.4",
+      "Jerusalem": "303.5"
+    },
+    {
+      "datetime": "2012-10-01 16:00:00",
+      "Vancouver": "284.624954535",
+      "Portland": "282.100480976",
+      "San Francisco": "289.446243412",
+      "Seattle": "281.78244858",
+      "Los Angeles": "291.857503395",
+      "San Diego": "291.553209206",
+      "Las Vegas": "293.381212832",
+      "Phoenix": "296.654466164",
+      "Albuquerque": "285.313345004",
+      "Denver": "284.59253007",
+      "San Antonio": "289.373344722",
+      "Dallas": "289.89855969",
+      "Houston": "288.371111111",
+      "Kansas City": "290.07866575",
+      "Minneapolis": "287.009165955",
+      "Saint Louis": "286.213142193",
+      "Chicago": "284.300133393",
+      "Nashville": "287.48791359",
+      "Indianapolis": "283.994444444",
+      "Atlanta": "294.064062959",
+      "Detroit": "284.278140131",
+      "Jacksonville": "298.393960613",
+      "Charlotte": "288.650991196",
+      "Miami": "299.800641223",
+      "Pittsburgh": "281.151870096",
+      "Toronto": "286.276495879",
+      "Philadelphia": "285.85044048",
+      "New York": "288.406203155",
+      "Montreal": "285.860929124",
+      "Boston": "287.277251086",
+      "Beersheba": "307.145199718",
+      "Tel Aviv District": "304.238014609",
+      "Eilat": "310.327307692",
+      "Haifa": "304.4",
+      "Nahariyya": "304.4",
+      "Jerusalem": "303.5"
+    }
+  ],
+  "hints": [
+    "36 number columns: if they measure the same thing (for example one column per crime type), reshape them into long form with plan step 'melt' to chart and filter them together. Leave out columns that are totals of the others.",
+    "'datetime' holds dates stored as text: clean_data.py turns them into dates."
+  ]
+}

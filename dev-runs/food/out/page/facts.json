@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rows": "777",
+    "columns": "8",
+    "scope": "Commodity: Rice (coarse)",
+    "first": "May 2020",
+    "last": "Jul 2026",
+    "source": "WFP, Bangladesh - Food Prices (HDX, CC BY-IGO)",
+    "rows_original": "34,490",
+    "rows_removed": "13,971"
+  },
+  "kpi": {
+    "average_price": "51.7 BDT",
+    "markets": "75",
+    "price_reports": "777"
+  },
+  "trend": {
+    "title": "Average retail price by month",
+    "type": "line",
+    "caption": "Latest 49.3 BDT (Jul 2026), −7.8% on a year earlier. Peak 53.5 BDT in Jul 2025.",
+    "note": "53 months without data are shown as gaps.",
+    "facts": {
+      "first": "37.6 BDT",
+      "first_period": "May 2020",
+      "last": "49.3 BDT",
+      "last_period": "Jul 2026",
+      "change_pct": "+31.1%",
+      "peak": "53.5 BDT",
+      "peak_period": "Jul 2025",
+      "low": "37.6 BDT",
+      "low_period": "May 2020",
+      "mean": "51.2 BDT",
+      "periods": "22",
+      "yoy_pct": "−7.8%",
+      "year_ago": "53.5 BDT"
+    }
+  },
+  "divisions": {
+    "title": "Average price by division",
+    "type": "bar",
+    "caption": "Highest: Barisal (54.3 BDT). Lowest: Rangpur (49.1 BDT).",
+    "note": "",
+    "facts": {
+      "top": "Barisal",
+      "top_value": "54.3 BDT",
+      "bottom": "Rangpur",
+      "bottom_value": "49.1 BDT",
+      "groups": "8",
+      "second": "Dhaka",
+      "second_value": "52.5 BDT",
+      "top_vs_bottom": "1.1"
+    }
+  },
+  "markets": {
+    "title": "Ten most expensive markets",
+    "type": "top_n",
+    "caption": "Highest: Munshiganj Sadar (59.8 BDT). Lowest: Rangpur Sadar (37.6 BDT).",
+    "note": "Showing the top 10 of 75.",
+    "facts": {
+      "top": "Munshiganj Sadar",
+      "top_value": "59.8 BDT",
+      "bottom": "Rangpur Sadar",
+      "bottom_value": "37.6 BDT",
+      "groups": "10",
+      "second": "Barisal Sadar",
+      "second_value": "58.1 BDT",
+      "top_vs_bottom": "1.6"
+    }
+  },
+  "spread": {
+    "title": "Spread of prices in each division",
+    "type": "box",
+    "caption": "Highest median: Barisal (54.5 BDT). Lowest: Rangpur (49 BDT).",
+    "note": "",
+    "facts": {
+      "highest_group": "Barisal",
+      "highest_median": "54.5 BDT",
+      "lowest_group": "Rangpur",
+      "lowest_median": "49 BDT",
+      "groups": "8"
+    }
+  },
+  "season": {
+    "title": "Average price by month and year",
+    "type": "calendar",
+    "caption": "On average Jan is highest (53.4 BDT) and May lowest (46.3 BDT). Highest single month: Jul 2025 (53.5 BDT).",
+    "note": "3 years without data are left blank.",
+    "facts": {
+      "peak_month": "Jan",
+      "peak_month_value": "53.4 BDT",
+      "low_month": "May",
+      "low_month_value": "46.3 BDT",
+      "peak_cell": "Jul 2025",
+      "peak_cell_value": "53.5 BDT"
+    }
+  }
+}

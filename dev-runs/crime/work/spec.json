@@ -1,0 +1,23 @@
+{
+  "title": "Bangladesh crime cases",
+  "subtitle": "Cases reported to Bangladesh Police, by month, police unit and crime type",
+  "source": "Bangladesh Police Headquarters crime statistics, merged in the bangladesh-crime-viz project",
+  "date": "Month",
+  "filters": [
+    {"column": "Crime type", "type": "multiselect"},
+    {"column": "Unit Type", "type": "multiselect"},
+    {"column": "Month", "type": "date_range", "label": "Months"}
+  ],
+  "kpis": [
+    {"label": "Cases", "column": "Cases", "agg": "sum", "unit": "cases"},
+    {"label": "Murder share", "column": "Cases", "agg": "share", "of": {"column": "Crime type", "in": ["Murder"]}},
+    {"label": "Police units", "column": "Police Unit", "agg": "nunique"}
+  ],
+  "charts": [
+    {"id": "trend", "type": "line", "x": "Month", "y": "Cases", "unit": "cases", "y_label": "Cases per month", "title": "Cases per month", "events": [{"date": "2024-08-05", "label": "5 Aug 2024"}], "wide": true},
+    {"id": "units", "type": "top_n", "x": "Police Unit", "y": "Cases", "n": 10, "unit": "cases", "y_label": "Cases", "title": "Police units with the most cases"},
+    {"id": "mix", "type": "stacked_bar", "x": "Month", "freq": "year", "color": "Crime type", "y": "Cases", "normalize": true, "x_label": "Year", "title": "Crime mix by year"},
+    {"id": "grid", "type": "heatmap", "x": "Crime type", "y": "Police Unit", "value": "Cases", "agg": "sum", "title": "Cases by unit and crime type", "wide": true},
+    {"id": "season", "type": "calendar", "x": "Month", "value": "Cases", "agg": "sum", "unit": "cases", "y_label": "Cases", "title": "Cases by month and year"}
+  ]
+}
